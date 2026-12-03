@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T04:32:49.846Z",
-  "windowStart": "2025-12-02T04:07:06.704Z",
-  "windowEnd": "2026-12-02T04:07:06.704Z",
+  "generatedAt": "2026-12-03T04:32:27.775Z",
+  "windowStart": "2025-12-03T04:06:13.594Z",
+  "windowEnd": "2026-12-03T04:06:13.594Z",
   "organization": "OpenHands",
   "repoCount": 62,
   "scannedRepoCount": 62,
-  "totalIssuesOpened": 2458,
-  "totalIssueComments": 4122,
+  "totalIssuesOpened": 2469,
+  "totalIssueComments": 4133,
   "skippedRepos": [],
   "repos": [
     {
@@ -160,7 +160,7 @@
       "repo": "extensions",
       "isArchived": false,
       "isFork": false,
-      "issuesOpenedCount": 107,
+      "issuesOpenedCount": 108,
       "issueCommentsCount": 58
     },
     {
@@ -244,8 +244,8 @@
       "repo": "OpenHands",
       "isArchived": false,
       "isFork": false,
-      "issuesOpenedCount": 1239,
-      "issueCommentsCount": 2154
+      "issuesOpenedCount": 1246,
+      "issueCommentsCount": 2165
     },
     {
       "repo": "openhands-aci",
@@ -272,8 +272,8 @@
       "repo": "OpenHands-CLI",
       "isArchived": false,
       "isFork": false,
-      "issuesOpenedCount": 63,
-      "issueCommentsCount": 180
+      "issuesOpenedCount": 62,
+      "issueCommentsCount": 176
     },
     {
       "repo": "OpenHands-Cloud",
@@ -384,8 +384,8 @@
       "repo": "software-agent-sdk",
       "isArchived": false,
       "isFork": false,
-      "issuesOpenedCount": 888,
-      "issueCommentsCount": 1398
+      "issuesOpenedCount": 892,
+      "issueCommentsCount": 1402
     },
     {
       "repo": "terraform-gcp-datadog-integration",
@@ -445,6 +445,548 @@
     }
   ],
   "recentActivities": [
+    {
+      "type": "issueOpened",
+      "githubUserId": "270839819",
+      "login": "tanbopiao",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/270839819?v=4",
+      "profileUrl": "https://github.com/tanbopiao",
+      "createdAt": "2026-12-03T02:11:00Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20250,
+        "title": "[Feature]: Built-in issue auto-triage agent (silent analysis → draft → auto-post)",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20250",
+        "createdAt": "2026-12-03T02:11:00Z"
+      }
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "14839255",
+      "login": "doktorjw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14839255?v=4",
+      "profileUrl": "https://github.com/doktorjw",
+      "createdAt": "2026-12-02T23:23:53Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20243,
+        "title": "[Bug]: After update, getting \"Failed to decrypt secret value\"",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20243",
+        "createdAt": "2026-12-02T19:03:01Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20243#issuecomment-7361942178"
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
+      "profileUrl": "https://github.com/enyst",
+      "createdAt": "2026-12-02T23:06:58Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20246,
+        "title": "Name conversation summary bounds and enforce arbitrary-value lint",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20246",
+        "createdAt": "2026-12-02T23:06:58Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
+      "profileUrl": "https://github.com/enyst",
+      "createdAt": "2026-12-02T23:06:53Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20245,
+        "title": "Name sidebar geometry and enforce arbitrary-value lint",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20245",
+        "createdAt": "2026-12-02T23:06:53Z"
+      }
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "20850300",
+      "login": "yjjnls",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20850300?v=4",
+      "profileUrl": "https://github.com/yjjnls",
+      "createdAt": "2026-12-02T23:06:02Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 19243,
+        "title": "[Feature]: Apply OpenHands tool permissions to information returned by allowed tools",
+        "url": "https://github.com/OpenHands/OpenHands/issues/19243",
+        "createdAt": "2026-11-02T15:48:33Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19243#issuecomment-7361563050"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
+      "profileUrl": "https://github.com/enyst",
+      "createdAt": "2026-12-02T20:45:13Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20224,
+        "title": "[Bug]: LLM profile form always saves stream: true, ignoring its Stream switch",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20224",
+        "createdAt": "2026-12-02T09:34:53Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20224#issuecomment-7358260174"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "125595456",
+      "login": "sanjay-senthilkumar01",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/125595456?v=4",
+      "profileUrl": "https://github.com/sanjay-senthilkumar01",
+      "createdAt": "2026-12-02T20:42:21Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 19783,
+        "title": "[Bug]: Explain sandbox OOM interruptions after automatic recovery",
+        "url": "https://github.com/OpenHands/OpenHands/issues/19783",
+        "createdAt": "2026-11-16T12:30:37Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19783#issuecomment-7358179148"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "36737524",
+      "login": "azalty",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36737524?v=4",
+      "profileUrl": "https://github.com/azalty",
+      "createdAt": "2026-12-02T20:22:51Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7252,
+        "title": "[Bug]: cryptography 51.0.0 breaks secret decryption and hides existing conversations",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7252",
+        "createdAt": "2026-12-02T09:05:26Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7252#issuecomment-7357645306"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "125595456",
+      "login": "sanjay-senthilkumar01",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/125595456?v=4",
+      "profileUrl": "https://github.com/sanjay-senthilkumar01",
+      "createdAt": "2026-12-02T20:14:22Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 6974,
+        "title": "[Feature]: Resolve agent profile sandbox specs in local Docker launches",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/6974",
+        "createdAt": "2026-11-18T21:39:37Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/6974#issuecomment-7357431245"
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "14839255",
+      "login": "doktorjw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14839255?v=4",
+      "profileUrl": "https://github.com/doktorjw",
+      "createdAt": "2026-12-02T19:03:01Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20243,
+        "title": "[Bug]: After update, getting \"Failed to decrypt secret value\"",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20243",
+        "createdAt": "2026-12-02T19:03:01Z"
+      }
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "179907377",
+      "login": "Roshithapendela",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/179907377?v=4",
+      "profileUrl": "https://github.com/Roshithapendela",
+      "createdAt": "2026-12-02T16:41:50Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20179,
+        "title": "Usage panel loses missing-price note when priced and zero-cost usage IDs share a model name",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20179",
+        "createdAt": "2026-11-30T14:26:44Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20179#issuecomment-7352328423"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "179907377",
+      "login": "Roshithapendela",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/179907377?v=4",
+      "profileUrl": "https://github.com/Roshithapendela",
+      "createdAt": "2026-12-02T16:37:06Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20200,
+        "title": "[Bug]: Local backend shows \"Disconnected\" when the Agent Server answers 409 for an unreadable settings.json",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20200",
+        "createdAt": "2026-12-01T09:01:42Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20200#issuecomment-7352211774"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "27355296",
+      "login": "hansaplasst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/27355296?v=4",
+      "profileUrl": "https://github.com/hansaplasst",
+      "createdAt": "2026-12-02T16:28:49Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7027,
+        "title": "[Feature]: Per-Agent Profile Persistent Memory",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7027",
+        "createdAt": "2026-11-20T02:41:04Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7027#issuecomment-7352006049"
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "130408422",
+      "login": "KauaLealz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/130408422?v=4",
+      "profileUrl": "https://github.com/KauaLealz",
+      "createdAt": "2026-12-02T16:10:31Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20240,
+        "title": "[Feature]: Let Projects run on an ACP profile, so a subscription-only setup can use them",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20240",
+        "createdAt": "2026-12-02T16:10:31Z"
+      }
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "172487439",
+      "login": "kyukiho",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/172487439?v=4",
+      "profileUrl": "https://github.com/kyukiho",
+      "createdAt": "2026-12-02T16:05:45Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20224,
+        "title": "[Bug]: LLM profile form always saves stream: true, ignoring its Stream switch",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20224",
+        "createdAt": "2026-12-02T09:34:53Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20224#issuecomment-7351427961"
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "178480331",
+      "login": "z99wE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/178480331?v=4",
+      "profileUrl": "https://github.com/z99wE",
+      "createdAt": "2026-12-02T15:12:39Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20236,
+        "title": "Proposal: optional Soloknuckle hygiene gate for agent workflows",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20236",
+        "createdAt": "2026-12-02T15:12:39Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "255025612",
+      "login": "smolpaws",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/255025612?v=4",
+      "profileUrl": "https://github.com/smolpaws",
+      "createdAt": "2026-12-02T15:08:40Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20232,
+        "title": "Name the MCP logo image inset and enforce arbitrary-value lint",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20232",
+        "createdAt": "2026-12-02T15:08:40Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "255025612",
+      "login": "smolpaws",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/255025612?v=4",
+      "profileUrl": "https://github.com/smolpaws",
+      "createdAt": "2026-12-02T15:08:32Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20231,
+        "title": "Name image-lightbox viewport bounds and enforce arbitrary-value lint",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20231",
+        "createdAt": "2026-12-02T15:08:32Z"
+      }
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "188351612",
+      "login": "Priyeshshrivastav",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/188351612?v=4",
+      "profileUrl": "https://github.com/Priyeshshrivastav",
+      "createdAt": "2026-12-02T12:52:21Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20227,
+        "title": "[Bug]: Pinned conversations disappear over time with age-based hiding disabled",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20227",
+        "createdAt": "2026-12-02T12:21:47Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20227#issuecomment-7346010269"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "121706971",
+      "login": "GenvaXie",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121706971?v=4",
+      "profileUrl": "https://github.com/GenvaXie",
+      "createdAt": "2026-12-02T12:11:26Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7252,
+        "title": "[Bug]: cryptography 51.0.0 breaks secret decryption and hides existing conversations",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7252",
+        "createdAt": "2026-12-02T09:05:26Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7252#issuecomment-7344968850"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "277719340",
+      "login": "JohanGauffin-sigma",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/277719340?v=4",
+      "profileUrl": "https://github.com/JohanGauffin-sigma",
+      "createdAt": "2026-12-02T12:04:11Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 18690,
+        "title": "Automation dashboard does not render plugin-spec scripts and configuration details",
+        "url": "https://github.com/OpenHands/OpenHands/issues/18690",
+        "createdAt": "2026-10-19T21:33:03Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/18690#issuecomment-7344797210"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "262621052",
+      "login": "balabommablock-cpu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/262621052?v=4",
+      "profileUrl": "https://github.com/balabommablock-cpu",
+      "createdAt": "2026-12-02T11:28:03Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20224,
+        "title": "[Bug]: LLM profile form always saves stream: true, ignoring its Stream switch",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20224",
+        "createdAt": "2026-12-02T09:34:53Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20224#issuecomment-7343960391"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "108950035",
+      "login": "Espoir-Loem",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/108950035?v=4",
+      "profileUrl": "https://github.com/Espoir-Loem",
+      "createdAt": "2026-12-02T11:23:27Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7193,
+        "title": "[Bug]: A failed metadata save after an extension install, update or uninstall leaves the folder and .installed.json out of sync",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7193",
+        "createdAt": "2026-11-29T05:49:12Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7193#issuecomment-7343853082"
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "78590845",
+      "login": "ChrisvDalen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78590845?v=4",
+      "profileUrl": "https://github.com/ChrisvDalen",
+      "createdAt": "2026-12-02T10:08:04Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7255,
+        "title": "[Bug] SDK 1.64.1 incompatible with cryptography 51.0.0 due to non-URL-safe Base64 encoding in Cipher",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7255",
+        "createdAt": "2026-12-02T10:08:04Z"
+      }
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "75591147",
+      "login": "LLLLLQ-4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/75591147?v=4",
+      "profileUrl": "https://github.com/LLLLLQ-4",
+      "createdAt": "2026-12-02T09:53:38Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 19243,
+        "title": "[Feature]: Apply OpenHands tool permissions to information returned by allowed tools",
+        "url": "https://github.com/OpenHands/OpenHands/issues/19243",
+        "createdAt": "2026-11-02T15:48:33Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19243#issuecomment-7341646171"
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
+      "profileUrl": "https://github.com/enyst",
+      "createdAt": "2026-12-02T09:34:53Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20224,
+        "title": "[Bug]: LLM profile form always saves stream: true, ignoring its Stream switch",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20224",
+        "createdAt": "2026-12-02T09:34:53Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
+      "profileUrl": "https://github.com/enyst",
+      "createdAt": "2026-12-02T09:34:53Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20223,
+        "title": "[Bug]: Add secret, Add MCP and Add LLM Profile are missing when a conversation is opened by its dashless id",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20223",
+        "createdAt": "2026-12-02T09:34:53Z"
+      }
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "75591147",
+      "login": "LLLLLQ-4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/75591147?v=4",
+      "profileUrl": "https://github.com/LLLLLQ-4",
+      "createdAt": "2026-12-02T09:21:57Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 19243,
+        "title": "[Feature]: Apply OpenHands tool permissions to information returned by allowed tools",
+        "url": "https://github.com/OpenHands/OpenHands/issues/19243",
+        "createdAt": "2026-11-02T15:48:33Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19243#issuecomment-7340778545"
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "273635599",
+      "login": "mojemackii",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/273635599?v=4",
+      "profileUrl": "https://github.com/mojemackii",
+      "createdAt": "2026-12-02T09:05:26Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7252,
+        "title": "[Bug]: cryptography 51.0.0 breaks secret decryption and hides existing conversations",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7252",
+        "createdAt": "2026-12-02T09:05:26Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "255516746",
+      "login": "ningsiyuan1024",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/255516746?v=4",
+      "profileUrl": "https://github.com/ningsiyuan1024",
+      "createdAt": "2026-12-02T07:57:31Z",
+      "issue": {
+        "repo": "OpenHands-CLI",
+        "number": 849,
+        "title": "[Bug]: CLI and ACP report success when --last is missing --resume",
+        "url": "https://github.com/OpenHands/OpenHands-CLI/issues/849",
+        "createdAt": "2026-12-02T07:57:31Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "255516746",
+      "login": "ningsiyuan1024",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/255516746?v=4",
+      "profileUrl": "https://github.com/ningsiyuan1024",
+      "createdAt": "2026-12-02T07:49:40Z",
+      "issue": {
+        "repo": "OpenHands-CLI",
+        "number": 848,
+        "title": "[Bug]: Mixed local and UTC timestamps prevent listing saved conversations",
+        "url": "https://github.com/OpenHands/OpenHands-CLI/issues/848",
+        "createdAt": "2026-12-02T07:49:40Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "255516746",
+      "login": "ningsiyuan1024",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/255516746?v=4",
+      "profileUrl": "https://github.com/ningsiyuan1024",
+      "createdAt": "2026-12-02T07:29:56Z",
+      "issue": {
+        "repo": "OpenHands-CLI",
+        "number": 847,
+        "title": "[Feature]: List saved local conversations as JSON for non-interactive callers",
+        "url": "https://github.com/OpenHands/OpenHands-CLI/issues/847",
+        "createdAt": "2026-12-02T07:29:56Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "255516746",
+      "login": "ningsiyuan1024",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/255516746?v=4",
+      "profileUrl": "https://github.com/ningsiyuan1024",
+      "createdAt": "2026-12-02T07:15:56Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7247,
+        "title": "[Feature]: Continue a truncated Glob result without guessing a narrower pattern",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7247",
+        "createdAt": "2026-12-02T07:15:56Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "105959405",
+      "login": "charly-jingan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/105959405?v=4",
+      "profileUrl": "https://github.com/charly-jingan",
+      "createdAt": "2026-12-02T05:57:59Z",
+      "issue": {
+        "repo": "extensions",
+        "number": 1020,
+        "title": "Make AgentRouter discoverable and installable in Agent Canvas",
+        "url": "https://github.com/OpenHands/extensions/issues/1020",
+        "createdAt": "2026-12-02T05:57:59Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "143160525",
+      "login": "Ohyesabhi28",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/143160525?v=4",
+      "profileUrl": "https://github.com/Ohyesabhi28",
+      "createdAt": "2026-12-02T04:57:10Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7242,
+        "title": "[Bug]: PatternSecurityAnalyzer and PolicyRailSecurityAnalyzer rate destructive PowerShell and cmd commands LOW, so no confirmation is requested on Windows",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7242",
+        "createdAt": "2026-12-02T04:57:10Z"
+      }
+    },
     {
       "type": "issueComment",
       "githubUserId": "2719310",
@@ -831,569 +1373,602 @@
         "createdAt": "2026-11-30T08:42:42Z"
       },
       "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20169#issuecomment-7274299213"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
-      "profileUrl": "https://github.com/enyst",
-      "createdAt": "2026-11-30T09:11:04Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20169,
-        "title": "[Bug]: Automation script viewer misrenders UTF-8 bundle filenames",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20169",
-        "createdAt": "2026-11-30T08:42:42Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20169#issuecomment-7273852802"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "65064180",
-      "login": "raunakpandey1",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/65064180?v=4",
-      "profileUrl": "https://github.com/raunakpandey1",
-      "createdAt": "2026-11-30T08:42:42Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20169,
-        "title": "[Bug]: Automation script viewer misrenders UTF-8 bundle filenames",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20169",
-        "createdAt": "2026-11-30T08:42:42Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "91446947",
-      "login": "Aniketchavan7",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/91446947?v=4",
-      "profileUrl": "https://github.com/Aniketchavan7",
-      "createdAt": "2026-11-30T03:29:43Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20053,
-        "title": "[Bug]: Composer resets to “Select a model” after switching to an OpenAI LLM profile",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20053",
-        "createdAt": "2026-11-24T16:53:11Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20053#issuecomment-7267941137"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "108950035",
-      "login": "Espoir-Loem",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/108950035?v=4",
-      "profileUrl": "https://github.com/Espoir-Loem",
-      "createdAt": "2026-11-29T23:53:38Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 7193,
-        "title": "[Bug]: A failed metadata save after an extension install, update or uninstall leaves the folder and .installed.json out of sync",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7193",
-        "createdAt": "2026-11-29T05:49:12Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7193#issuecomment-7264806201"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "25086",
-      "login": "RobLoach",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25086?v=4",
-      "profileUrl": "https://github.com/RobLoach",
-      "createdAt": "2026-11-29T22:13:05Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20161,
-        "title": "[Feature]: Swipe to open and close the sidebar",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20161",
-        "createdAt": "2026-11-29T22:13:05Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "25086",
-      "login": "RobLoach",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25086?v=4",
-      "profileUrl": "https://github.com/RobLoach",
-      "createdAt": "2026-11-29T20:53:29Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20140,
-        "title": "[Bug]: Getting Started checklist preference does not persist across browsers",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20140",
-        "createdAt": "2026-11-28T07:21:32Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20140#issuecomment-7262438651"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "193328253",
-      "login": "Aadithya-kl",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/193328253?v=4",
-      "profileUrl": "https://github.com/Aadithya-kl",
-      "createdAt": "2026-11-29T19:32:49Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20156,
-        "title": "[Feature]: Persist the Voice input API key in localStorage",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20156",
-        "createdAt": "2026-11-29T18:25:52Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20156#issuecomment-7261365139"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "25086",
-      "login": "RobLoach",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25086?v=4",
-      "profileUrl": "https://github.com/RobLoach",
-      "createdAt": "2026-11-29T18:25:52Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20156,
-        "title": "[Feature]: Persist the Voice input API key in localStorage",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20156",
-        "createdAt": "2026-11-29T18:25:52Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "46839256",
-      "login": "Xi0ng8",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/46839256?v=4",
-      "profileUrl": "https://github.com/Xi0ng8",
-      "createdAt": "2026-11-29T16:44:31Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20027,
-        "title": "[Bug]: Agent profile selects show a Clear selection button that blanks the field but keeps the stored value",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20027",
-        "createdAt": "2026-11-24T09:42:13Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20027#issuecomment-7259141182"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "67019014",
-      "login": "blindgineer",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/67019014?v=4",
-      "profileUrl": "https://github.com/blindgineer",
-      "createdAt": "2026-11-29T12:33:51Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20104,
-        "title": "[Bug]: Onboarding progress bar has no accessible name (aria-label missing)",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20104",
-        "createdAt": "2026-11-26T13:50:31Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20104#issuecomment-7255902482"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
-      "profileUrl": "https://github.com/enyst",
-      "createdAt": "2026-11-29T09:31:29Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20148,
-        "title": "[Bug]: Leaving the phone panel page by widening the window with a diff expanded throws \"AbstractContextKeyService has been disposed\"",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20148",
-        "createdAt": "2026-11-29T09:31:29Z"
-      }
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "167346074",
-      "login": "vnktadithya",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/167346074?v=4",
-      "profileUrl": "https://github.com/vnktadithya",
-      "createdAt": "2026-11-29T05:49:12Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 7193,
-        "title": "[Bug]: A failed metadata save after an extension install, update or uninstall leaves the folder and .installed.json out of sync",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7193",
-        "createdAt": "2026-11-29T05:49:12Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "11617914",
-      "login": "naveenalavilli",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11617914?v=4",
-      "profileUrl": "https://github.com/naveenalavilli",
-      "createdAt": "2026-11-29T05:02:09Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20104,
-        "title": "[Bug]: Onboarding progress bar has no accessible name (aria-label missing)",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20104",
-        "createdAt": "2026-11-26T13:50:31Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20104#issuecomment-7251009001"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "56189",
-      "login": "hboon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56189?v=4",
-      "profileUrl": "https://github.com/hboon",
-      "createdAt": "2026-11-29T03:41:48Z",
-      "issue": {
-        "repo": "extensions",
-        "number": 1009,
-        "title": "Add LinkBunny Exchange to the local OpenHands integration catalog",
-        "url": "https://github.com/OpenHands/extensions/issues/1009",
-        "createdAt": "2026-11-29T03:41:48Z"
-      }
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "356512820",
-      "login": "apexianodes-dot",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/356512820?v=4",
-      "profileUrl": "https://github.com/apexianodes-dot",
-      "createdAt": "2026-11-29T00:41:11Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 7190,
-        "title": "winnft73.1",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7190",
-        "createdAt": "2026-11-29T00:41:11Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "24490353",
-      "login": "lx3133584",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24490353?v=4",
-      "profileUrl": "https://github.com/lx3133584",
-      "createdAt": "2026-11-28T23:40:52Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20097,
-        "title": "[Bug]: gemini-cli default model gemini-2.5-pro is rerouted by Google from 2026-12-01",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20097",
-        "createdAt": "2026-11-26T11:14:38Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20097#issuecomment-7247591916"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "24490353",
-      "login": "lx3133584",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24490353?v=4",
-      "profileUrl": "https://github.com/lx3133584",
-      "createdAt": "2026-11-28T23:37:18Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20102,
-        "title": "[Bug]: Manage backends modal is a keyboard trap — no close button, no Escape, no backdrop dismiss",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20102",
-        "createdAt": "2026-11-26T13:47:48Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20102#issuecomment-7247552926"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "7794118",
-      "login": "rkmasiello",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7794118?v=4",
-      "profileUrl": "https://github.com/rkmasiello",
-      "createdAt": "2026-11-28T19:37:15Z",
-      "issue": {
-        "repo": "extensions",
-        "number": 1008,
-        "title": "Add Dealport's hosted MCP server (cited US company, parcel, and filing records) to the integration catalog",
-        "url": "https://github.com/OpenHands/extensions/issues/1008",
-        "createdAt": "2026-11-28T19:37:15Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "347001183",
-      "login": "samsubudesh-blip",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/347001183?v=4",
-      "profileUrl": "https://github.com/samsubudesh-blip",
-      "createdAt": "2026-11-28T17:29:08Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 19274,
-        "title": "[Bug]: OpenHands Cloud — 401 token_not_found_in_db with free DeepSeek model",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19274",
-        "createdAt": "2026-11-03T12:02:30Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19274#issuecomment-7243052215"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "181547796",
-      "login": "Arkit-k",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/181547796?v=4",
-      "profileUrl": "https://github.com/Arkit-k",
-      "createdAt": "2026-11-28T12:45:12Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 19951,
-        "title": "[Bug]: Chat file references with line and column numbers are not clickable",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19951",
-        "createdAt": "2026-11-22T07:43:02Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19951#issuecomment-7239442447"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "183992625",
-      "login": "Liz-Lian",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/183992625?v=4",
-      "profileUrl": "https://github.com/Liz-Lian",
-      "createdAt": "2026-11-28T10:09:43Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 6765,
-        "title": "[Feature]: Let ACP agents' elicitations reach the person instead of declining them",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/6765",
-        "createdAt": "2026-11-11T19:50:13Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/6765#issuecomment-7237711857"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "22980758",
-      "login": "sripadha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/22980758?v=4",
-      "profileUrl": "https://github.com/sripadha",
-      "createdAt": "2026-11-28T09:43:58Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20140,
-        "title": "[Bug]: Getting Started checklist preference does not persist across browsers",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20140",
-        "createdAt": "2026-11-28T07:21:32Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20140#issuecomment-7237429461"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
-      "profileUrl": "https://github.com/enyst",
-      "createdAt": "2026-11-28T08:29:40Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 7183,
-        "title": "[Bug]: Hyphenated deepseek-v4-1-flash ids are misclassified as text-only and reject images",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7183",
-        "createdAt": "2026-11-28T03:04:48Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7183#issuecomment-7236618466"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "108305128",
-      "login": "ashleyl11",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/108305128?v=4",
-      "profileUrl": "https://github.com/ashleyl11",
-      "createdAt": "2026-11-28T07:21:32Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20140,
-        "title": "[Bug]: Getting Started checklist preference does not persist across browsers",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20140",
-        "createdAt": "2026-11-28T07:21:32Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "24490353",
-      "login": "lx3133584",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24490353?v=4",
-      "profileUrl": "https://github.com/lx3133584",
-      "createdAt": "2026-11-28T06:49:46Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20102,
-        "title": "[Bug]: Manage backends modal is a keyboard trap — no close button, no Escape, no backdrop dismiss",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20102",
-        "createdAt": "2026-11-26T13:47:48Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20102#issuecomment-7235543372"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "24490353",
-      "login": "lx3133584",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24490353?v=4",
-      "profileUrl": "https://github.com/lx3133584",
-      "createdAt": "2026-11-28T06:33:05Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20102,
-        "title": "[Bug]: Manage backends modal is a keyboard trap — no close button, no Escape, no backdrop dismiss",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20102",
-        "createdAt": "2026-11-26T13:47:48Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20102#issuecomment-7235366911"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "53290691",
-      "login": "kobago",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/53290691?v=4",
-      "profileUrl": "https://github.com/kobago",
-      "createdAt": "2026-11-28T03:04:48Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 7183,
-        "title": "[Bug]: Hyphenated deepseek-v4-1-flash ids are misclassified as text-only and reject images",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7183",
-        "createdAt": "2026-11-28T03:04:48Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "161206657",
-      "login": "Jaisev-Sachdev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/161206657?v=4",
-      "profileUrl": "https://github.com/Jaisev-Sachdev",
-      "createdAt": "2026-11-28T02:14:21Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 7172,
-        "title": "[Feature]: Warn when an Anthropic model is not matched for prompt caching (with cache hit rate data across 10 releases)",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7172",
-        "createdAt": "2026-11-27T12:03:15Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7172#issuecomment-7232227080"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "175494844",
-      "login": "vibewrk",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/175494844?v=4",
-      "profileUrl": "https://github.com/vibewrk",
-      "createdAt": "2026-11-27T19:31:49Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 5480,
-        "title": "[Feature]: Let ACP clients answer permission requests instead of always selecting the first option",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/5480",
-        "createdAt": "2026-10-03T17:26:47Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/5480#issuecomment-7226617585"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "181562451",
-      "login": "kote028",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/181562451?v=4",
-      "profileUrl": "https://github.com/kote028",
-      "createdAt": "2026-11-27T12:25:47Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 7174,
-        "title": "Remote workspace can miss timeouts enforced by the agent server",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7174",
-        "createdAt": "2026-11-27T12:25:47Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "181562451",
-      "login": "kote028",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/181562451?v=4",
-      "profileUrl": "https://github.com/kote028",
-      "createdAt": "2026-11-27T12:19:52Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20128,
-        "title": "OpenHands Cloud automation fails to clone large GitHub repositories without providing a clear error message",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20128",
-        "createdAt": "2026-11-27T10:08:55Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20128#issuecomment-7218114354"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "94706243",
-      "login": "Musti7even",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/94706243?v=4",
-      "profileUrl": "https://github.com/Musti7even",
-      "createdAt": "2026-11-27T12:05:14Z",
-      "issue": {
-        "repo": "extensions",
-        "number": 1003,
-        "title": "Add Mobilebox's hosted MCP server (cloud Android phones and iOS simulators) to the integration catalog",
-        "url": "https://github.com/OpenHands/extensions/issues/1003",
-        "createdAt": "2026-11-27T12:05:14Z"
-      }
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "161206657",
-      "login": "Jaisev-Sachdev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/161206657?v=4",
-      "profileUrl": "https://github.com/Jaisev-Sachdev",
-      "createdAt": "2026-11-27T12:03:15Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 7172,
-        "title": "[Feature]: Warn when an Anthropic model is not matched for prompt caching (with cache hit rate data across 10 releases)",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7172",
-        "createdAt": "2026-11-27T12:03:15Z"
-      }
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "64604745",
-      "login": "baldbuffalo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/64604745?v=4",
-      "profileUrl": "https://github.com/baldbuffalo",
-      "createdAt": "2026-11-27T10:08:55Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20128,
-        "title": "OpenHands Cloud automation fails to clone large GitHub repositories without providing a clear error message",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20128",
-        "createdAt": "2026-11-27T10:08:55Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "189540702",
-      "login": "linqiang-max",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/189540702?v=4",
-      "profileUrl": "https://github.com/linqiang-max",
-      "createdAt": "2026-11-27T03:49:04Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20097,
-        "title": "[Bug]: gemini-cli default model gemini-2.5-pro is rerouted by Google from 2026-12-01",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20097",
-        "createdAt": "2026-11-26T11:14:38Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20097#issuecomment-7209294844"
     }
   ],
   "yearlyTotals": {
     "2025": {
-      "issuesOpened": 73,
-      "issueComments": 238,
-      "uniqueIssueOpeners": 38,
-      "uniqueCommenters": 67
+      "issuesOpened": 66,
+      "issueComments": 233,
+      "uniqueIssueOpeners": 34,
+      "uniqueCommenters": 65
     },
     "2026": {
-      "issuesOpened": 2385,
-      "issueComments": 3884,
-      "uniqueIssueOpeners": 810,
-      "uniqueCommenters": 984
+      "issuesOpened": 2403,
+      "issueComments": 3900,
+      "uniqueIssueOpeners": 816,
+      "uniqueCommenters": 992
     }
   },
   "users": [
+    {
+      "githubUserId": "270839819",
+      "login": "tanbopiao",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/270839819?v=4",
+      "profileUrl": "https://github.com/tanbopiao",
+      "issuesOpenedCount": 2,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-01T07:49:30Z",
+      "mostRecentActivityAt": "2026-12-03T02:11:00Z",
+      "firstIssue": {
+        "repo": "OpenHands",
+        "number": 20197,
+        "title": "fix(security): don't trust client-supplied X-Forwarded-Host when forwarding client origin to the editor proxy",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20197",
+        "createdAt": "2026-12-01T07:49:30Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 20250,
+        "title": "[Feature]: Built-in issue auto-triage agent (silent analysis → draft → auto-post)",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20250",
+        "createdAt": "2026-12-03T02:11:00Z"
+      },
+      "mostRecentComment": null
+    },
+    {
+      "githubUserId": "14839255",
+      "login": "doktorjw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14839255?v=4",
+      "profileUrl": "https://github.com/doktorjw",
+      "issuesOpenedCount": 2,
+      "issueCommentsCount": 4,
+      "firstActivityAt": "2026-09-18T14:38:12Z",
+      "mostRecentActivityAt": "2026-12-02T23:23:53Z",
+      "firstIssue": {
+        "repo": "OpenHands",
+        "number": 17525,
+        "title": "[Bug]: Error generation conversation title fails prompts",
+        "url": "https://github.com/OpenHands/OpenHands/issues/17525",
+        "createdAt": "2026-09-18T14:38:12Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 20243,
+        "title": "[Bug]: After update, getting \"Failed to decrypt secret value\"",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20243",
+        "createdAt": "2026-12-02T19:03:01Z"
+      },
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 20243,
+        "title": "[Bug]: After update, getting \"Failed to decrypt secret value\"",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20243",
+        "createdAt": "2026-12-02T23:23:53Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20243#issuecomment-7361942178"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
+      "profileUrl": "https://github.com/enyst",
+      "issuesOpenedCount": 796,
+      "issueCommentsCount": 1168,
+      "firstActivityAt": "2025-12-03T10:17:50Z",
+      "mostRecentActivityAt": "2026-12-02T23:06:58Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 1331,
+        "title": "Vision capability detection + image serialization with LiteLLM/OpenRouter: inconsistent supports_vision on prefixed names can drop images or cause 400s",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/1331",
+        "createdAt": "2025-12-05T00:26:04Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 20246,
+        "title": "Name conversation summary bounds and enforce arbitrary-value lint",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20246",
+        "createdAt": "2026-12-02T23:06:58Z"
+      },
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 20224,
+        "title": "[Bug]: LLM profile form always saves stream: true, ignoring its Stream switch",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20224",
+        "createdAt": "2026-12-02T20:45:13Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20224#issuecomment-7358260174"
+      }
+    },
+    {
+      "githubUserId": "20850300",
+      "login": "yjjnls",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20850300?v=4",
+      "profileUrl": "https://github.com/yjjnls",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 4,
+      "firstActivityAt": "2026-11-19T12:25:26Z",
+      "mostRecentActivityAt": "2026-12-02T23:06:02Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 19243,
+        "title": "[Feature]: Apply OpenHands tool permissions to information returned by allowed tools",
+        "url": "https://github.com/OpenHands/OpenHands/issues/19243",
+        "createdAt": "2026-12-02T23:06:02Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19243#issuecomment-7361563050"
+      }
+    },
+    {
+      "githubUserId": "125595456",
+      "login": "sanjay-senthilkumar01",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/125595456?v=4",
+      "profileUrl": "https://github.com/sanjay-senthilkumar01",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 2,
+      "firstActivityAt": "2026-12-02T20:14:22Z",
+      "mostRecentActivityAt": "2026-12-02T20:42:21Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 19783,
+        "title": "[Bug]: Explain sandbox OOM interruptions after automatic recovery",
+        "url": "https://github.com/OpenHands/OpenHands/issues/19783",
+        "createdAt": "2026-12-02T20:42:21Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19783#issuecomment-7358179148"
+      }
+    },
+    {
+      "githubUserId": "36737524",
+      "login": "azalty",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36737524?v=4",
+      "profileUrl": "https://github.com/azalty",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 1,
+      "firstActivityAt": "2026-12-02T20:22:51Z",
+      "mostRecentActivityAt": "2026-12-02T20:22:51Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "software-agent-sdk",
+        "number": 7252,
+        "title": "[Bug]: cryptography 51.0.0 breaks secret decryption and hides existing conversations",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7252",
+        "createdAt": "2026-12-02T20:22:51Z",
+        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7252#issuecomment-7357645306"
+      }
+    },
+    {
+      "githubUserId": "179907377",
+      "login": "Roshithapendela",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/179907377?v=4",
+      "profileUrl": "https://github.com/Roshithapendela",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 2,
+      "firstActivityAt": "2026-12-02T16:37:06Z",
+      "mostRecentActivityAt": "2026-12-02T16:41:50Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 20179,
+        "title": "Usage panel loses missing-price note when priced and zero-cost usage IDs share a model name",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20179",
+        "createdAt": "2026-12-02T16:41:50Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20179#issuecomment-7352328423"
+      }
+    },
+    {
+      "githubUserId": "27355296",
+      "login": "hansaplasst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/27355296?v=4",
+      "profileUrl": "https://github.com/hansaplasst",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 2,
+      "firstActivityAt": "2026-11-20T02:41:04Z",
+      "mostRecentActivityAt": "2026-12-02T16:28:49Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7027,
+        "title": "[Feature]: Per-Agent Profile Persistent Memory",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7027",
+        "createdAt": "2026-11-20T02:41:04Z"
+      },
+      "mostRecentIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7027,
+        "title": "[Feature]: Per-Agent Profile Persistent Memory",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7027",
+        "createdAt": "2026-11-20T02:41:04Z"
+      },
+      "mostRecentComment": {
+        "repo": "software-agent-sdk",
+        "number": 7027,
+        "title": "[Feature]: Per-Agent Profile Persistent Memory",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7027",
+        "createdAt": "2026-12-02T16:28:49Z",
+        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7027#issuecomment-7352006049"
+      }
+    },
+    {
+      "githubUserId": "130408422",
+      "login": "KauaLealz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/130408422?v=4",
+      "profileUrl": "https://github.com/KauaLealz",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-02T16:10:31Z",
+      "mostRecentActivityAt": "2026-12-02T16:10:31Z",
+      "firstIssue": {
+        "repo": "OpenHands",
+        "number": 20240,
+        "title": "[Feature]: Let Projects run on an ACP profile, so a subscription-only setup can use them",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20240",
+        "createdAt": "2026-12-02T16:10:31Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 20240,
+        "title": "[Feature]: Let Projects run on an ACP profile, so a subscription-only setup can use them",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20240",
+        "createdAt": "2026-12-02T16:10:31Z"
+      },
+      "mostRecentComment": null
+    },
+    {
+      "githubUserId": "172487439",
+      "login": "kyukiho",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/172487439?v=4",
+      "profileUrl": "https://github.com/kyukiho",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 1,
+      "firstActivityAt": "2026-12-02T16:05:45Z",
+      "mostRecentActivityAt": "2026-12-02T16:05:45Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 20224,
+        "title": "[Bug]: LLM profile form always saves stream: true, ignoring its Stream switch",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20224",
+        "createdAt": "2026-12-02T16:05:45Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20224#issuecomment-7351427961"
+      }
+    },
+    {
+      "githubUserId": "178480331",
+      "login": "z99wE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/178480331?v=4",
+      "profileUrl": "https://github.com/z99wE",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-02T15:12:39Z",
+      "mostRecentActivityAt": "2026-12-02T15:12:39Z",
+      "firstIssue": {
+        "repo": "OpenHands",
+        "number": 20236,
+        "title": "Proposal: optional Soloknuckle hygiene gate for agent workflows",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20236",
+        "createdAt": "2026-12-02T15:12:39Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 20236,
+        "title": "Proposal: optional Soloknuckle hygiene gate for agent workflows",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20236",
+        "createdAt": "2026-12-02T15:12:39Z"
+      },
+      "mostRecentComment": null
+    },
+    {
+      "githubUserId": "255025612",
+      "login": "smolpaws",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/255025612?v=4",
+      "profileUrl": "https://github.com/smolpaws",
+      "issuesOpenedCount": 126,
+      "issueCommentsCount": 95,
+      "firstActivityAt": "2026-01-15T19:57:54Z",
+      "mostRecentActivityAt": "2026-12-02T15:08:40Z",
+      "firstIssue": {
+        "repo": "OpenHands",
+        "number": 12451,
+        "title": "test issue via api",
+        "url": "https://github.com/OpenHands/OpenHands/issues/12451",
+        "createdAt": "2026-01-15T19:57:54Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 20232,
+        "title": "Name the MCP logo image inset and enforce arbitrary-value lint",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20232",
+        "createdAt": "2026-12-02T15:08:40Z"
+      },
+      "mostRecentComment": {
+        "repo": "software-agent-sdk",
+        "number": 6627,
+        "title": "[Feature]: Tag filter and tag list for conversation search",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/6627",
+        "createdAt": "2026-12-01T03:34:27Z",
+        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/6627#issuecomment-7299845795"
+      }
+    },
+    {
+      "githubUserId": "188351612",
+      "login": "Priyeshshrivastav",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/188351612?v=4",
+      "profileUrl": "https://github.com/Priyeshshrivastav",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 1,
+      "firstActivityAt": "2026-12-02T12:52:21Z",
+      "mostRecentActivityAt": "2026-12-02T12:52:21Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 20227,
+        "title": "[Bug]: Pinned conversations disappear over time with age-based hiding disabled",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20227",
+        "createdAt": "2026-12-02T12:52:21Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20227#issuecomment-7346010269"
+      }
+    },
+    {
+      "githubUserId": "121706971",
+      "login": "GenvaXie",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121706971?v=4",
+      "profileUrl": "https://github.com/GenvaXie",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 1,
+      "firstActivityAt": "2026-12-02T12:11:26Z",
+      "mostRecentActivityAt": "2026-12-02T12:11:26Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "software-agent-sdk",
+        "number": 7252,
+        "title": "[Bug]: cryptography 51.0.0 breaks secret decryption and hides existing conversations",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7252",
+        "createdAt": "2026-12-02T12:11:26Z",
+        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7252#issuecomment-7344968850"
+      }
+    },
+    {
+      "githubUserId": "277719340",
+      "login": "JohanGauffin-sigma",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/277719340?v=4",
+      "profileUrl": "https://github.com/JohanGauffin-sigma",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 1,
+      "firstActivityAt": "2026-12-02T12:04:11Z",
+      "mostRecentActivityAt": "2026-12-02T12:04:11Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 18690,
+        "title": "Automation dashboard does not render plugin-spec scripts and configuration details",
+        "url": "https://github.com/OpenHands/OpenHands/issues/18690",
+        "createdAt": "2026-12-02T12:04:11Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/18690#issuecomment-7344797210"
+      }
+    },
+    {
+      "githubUserId": "262621052",
+      "login": "balabommablock-cpu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/262621052?v=4",
+      "profileUrl": "https://github.com/balabommablock-cpu",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 20,
+      "firstActivityAt": "2026-10-18T04:04:06Z",
+      "mostRecentActivityAt": "2026-12-02T11:28:03Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 6110,
+        "title": "[Bug]: file_editor str_replace reports \"has been edited\" when old_str == new_str, so agents repeat the no-op",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/6110",
+        "createdAt": "2026-10-20T12:02:47Z"
+      },
+      "mostRecentIssue": {
+        "repo": "software-agent-sdk",
+        "number": 6110,
+        "title": "[Bug]: file_editor str_replace reports \"has been edited\" when old_str == new_str, so agents repeat the no-op",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/6110",
+        "createdAt": "2026-10-20T12:02:47Z"
+      },
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 20224,
+        "title": "[Bug]: LLM profile form always saves stream: true, ignoring its Stream switch",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20224",
+        "createdAt": "2026-12-02T11:28:03Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20224#issuecomment-7343960391"
+      }
+    },
+    {
+      "githubUserId": "108950035",
+      "login": "Espoir-Loem",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/108950035?v=4",
+      "profileUrl": "https://github.com/Espoir-Loem",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 2,
+      "firstActivityAt": "2026-11-29T23:53:38Z",
+      "mostRecentActivityAt": "2026-12-02T11:23:27Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "software-agent-sdk",
+        "number": 7193,
+        "title": "[Bug]: A failed metadata save after an extension install, update or uninstall leaves the folder and .installed.json out of sync",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7193",
+        "createdAt": "2026-12-02T11:23:27Z",
+        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7193#issuecomment-7343853082"
+      }
+    },
+    {
+      "githubUserId": "78590845",
+      "login": "ChrisvDalen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78590845?v=4",
+      "profileUrl": "https://github.com/ChrisvDalen",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-02T10:08:04Z",
+      "mostRecentActivityAt": "2026-12-02T10:08:04Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7255,
+        "title": "[Bug] SDK 1.64.1 incompatible with cryptography 51.0.0 due to non-URL-safe Base64 encoding in Cipher",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7255",
+        "createdAt": "2026-12-02T10:08:04Z"
+      },
+      "mostRecentIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7255,
+        "title": "[Bug] SDK 1.64.1 incompatible with cryptography 51.0.0 due to non-URL-safe Base64 encoding in Cipher",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7255",
+        "createdAt": "2026-12-02T10:08:04Z"
+      },
+      "mostRecentComment": null
+    },
+    {
+      "githubUserId": "75591147",
+      "login": "LLLLLQ-4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/75591147?v=4",
+      "profileUrl": "https://github.com/LLLLLQ-4",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 2,
+      "firstActivityAt": "2026-11-02T15:48:33Z",
+      "mostRecentActivityAt": "2026-12-02T09:53:38Z",
+      "firstIssue": {
+        "repo": "OpenHands",
+        "number": 19243,
+        "title": "[Feature]: Apply OpenHands tool permissions to information returned by allowed tools",
+        "url": "https://github.com/OpenHands/OpenHands/issues/19243",
+        "createdAt": "2026-11-02T15:48:33Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 19243,
+        "title": "[Feature]: Apply OpenHands tool permissions to information returned by allowed tools",
+        "url": "https://github.com/OpenHands/OpenHands/issues/19243",
+        "createdAt": "2026-11-02T15:48:33Z"
+      },
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 19243,
+        "title": "[Feature]: Apply OpenHands tool permissions to information returned by allowed tools",
+        "url": "https://github.com/OpenHands/OpenHands/issues/19243",
+        "createdAt": "2026-12-02T09:53:38Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19243#issuecomment-7341646171"
+      }
+    },
+    {
+      "githubUserId": "273635599",
+      "login": "mojemackii",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/273635599?v=4",
+      "profileUrl": "https://github.com/mojemackii",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-02T09:05:26Z",
+      "mostRecentActivityAt": "2026-12-02T09:05:26Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7252,
+        "title": "[Bug]: cryptography 51.0.0 breaks secret decryption and hides existing conversations",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7252",
+        "createdAt": "2026-12-02T09:05:26Z"
+      },
+      "mostRecentIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7252,
+        "title": "[Bug]: cryptography 51.0.0 breaks secret decryption and hides existing conversations",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7252",
+        "createdAt": "2026-12-02T09:05:26Z"
+      },
+      "mostRecentComment": null
+    },
+    {
+      "githubUserId": "255516746",
+      "login": "ningsiyuan1024",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/255516746?v=4",
+      "profileUrl": "https://github.com/ningsiyuan1024",
+      "issuesOpenedCount": 4,
+      "issueCommentsCount": 4,
+      "firstActivityAt": "2026-11-25T09:51:08Z",
+      "mostRecentActivityAt": "2026-12-02T07:57:31Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7247,
+        "title": "[Feature]: Continue a truncated Glob result without guessing a narrower pattern",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7247",
+        "createdAt": "2026-12-02T07:15:56Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands-CLI",
+        "number": 849,
+        "title": "[Bug]: CLI and ACP report success when --last is missing --resume",
+        "url": "https://github.com/OpenHands/OpenHands-CLI/issues/849",
+        "createdAt": "2026-12-02T07:57:31Z"
+      },
+      "mostRecentComment": {
+        "repo": "software-agent-sdk",
+        "number": 7027,
+        "title": "[Feature]: Per-Agent Profile Persistent Memory",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7027",
+        "createdAt": "2026-12-01T03:35:09Z",
+        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7027#issuecomment-7299857696"
+      }
+    },
+    {
+      "githubUserId": "105959405",
+      "login": "charly-jingan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/105959405?v=4",
+      "profileUrl": "https://github.com/charly-jingan",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-02T05:57:59Z",
+      "mostRecentActivityAt": "2026-12-02T05:57:59Z",
+      "firstIssue": {
+        "repo": "extensions",
+        "number": 1020,
+        "title": "Make AgentRouter discoverable and installable in Agent Canvas",
+        "url": "https://github.com/OpenHands/extensions/issues/1020",
+        "createdAt": "2026-12-02T05:57:59Z"
+      },
+      "mostRecentIssue": {
+        "repo": "extensions",
+        "number": 1020,
+        "title": "Make AgentRouter discoverable and installable in Agent Canvas",
+        "url": "https://github.com/OpenHands/extensions/issues/1020",
+        "createdAt": "2026-12-02T05:57:59Z"
+      },
+      "mostRecentComment": null
+    },
+    {
+      "githubUserId": "143160525",
+      "login": "Ohyesabhi28",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/143160525?v=4",
+      "profileUrl": "https://github.com/Ohyesabhi28",
+      "issuesOpenedCount": 3,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-01T19:20:31Z",
+      "mostRecentActivityAt": "2026-12-02T04:57:10Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7235,
+        "title": "[Bug]: Windows terminal corrupts non-ASCII text in commands and output (PowerShell 5.1)",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7235",
+        "createdAt": "2026-12-01T19:20:31Z"
+      },
+      "mostRecentIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7242,
+        "title": "[Bug]: PatternSecurityAnalyzer and PolicyRailSecurityAnalyzer rate destructive PowerShell and cmd commands LOW, so no confirmation is requested on Windows",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7242",
+        "createdAt": "2026-12-02T04:57:10Z"
+      },
+      "mostRecentComment": null
+    },
     {
       "githubUserId": "2719310",
       "login": "Sarke",
@@ -1447,31 +2022,6 @@
       }
     },
     {
-      "githubUserId": "143160525",
-      "login": "Ohyesabhi28",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/143160525?v=4",
-      "profileUrl": "https://github.com/Ohyesabhi28",
-      "issuesOpenedCount": 2,
-      "issueCommentsCount": 0,
-      "firstActivityAt": "2026-12-01T19:20:31Z",
-      "mostRecentActivityAt": "2026-12-01T19:20:35Z",
-      "firstIssue": {
-        "repo": "software-agent-sdk",
-        "number": 7235,
-        "title": "[Bug]: Windows terminal corrupts non-ASCII text in commands and output (PowerShell 5.1)",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7235",
-        "createdAt": "2026-12-01T19:20:31Z"
-      },
-      "mostRecentIssue": {
-        "repo": "software-agent-sdk",
-        "number": 7236,
-        "title": "[Bug]: On Windows, file_editor and apply_patch convert LF line endings to CRLF",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7236",
-        "createdAt": "2026-12-01T19:20:35Z"
-      },
-      "mostRecentComment": null
-    },
-    {
       "githubUserId": "60463264",
       "login": "qyb156",
       "avatarUrl": "https://avatars.githubusercontent.com/u/60463264?v=4",
@@ -1518,63 +2068,6 @@
         "title": "[Bug]: MCP outer execution timeout advises retrying committed non-idempotent calls",
         "url": "https://github.com/OpenHands/software-agent-sdk/issues/7229",
         "createdAt": "2026-12-01T12:35:30Z"
-      },
-      "mostRecentComment": null
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
-      "profileUrl": "https://github.com/enyst",
-      "issuesOpenedCount": 793,
-      "issueCommentsCount": 1167,
-      "firstActivityAt": "2025-12-02T05:34:59Z",
-      "mostRecentActivityAt": "2026-12-01T09:25:53Z",
-      "firstIssue": {
-        "repo": "OpenHands-CLI",
-        "number": 154,
-        "title": "400 error about `metadata.tags`",
-        "url": "https://github.com/OpenHands/OpenHands-CLI/issues/154",
-        "createdAt": "2025-12-02T05:34:59Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands",
-        "number": 20201,
-        "title": "[Bug]: GitHub worker templates are blocked on \"Before you start\" on a local backend",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20201",
-        "createdAt": "2026-12-01T09:25:53Z"
-      },
-      "mostRecentComment": {
-        "repo": "OpenHands",
-        "number": 19959,
-        "title": "[Bug]: Failed settings load silently falls back to default values (and a save then overwrites real settings)",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19959",
-        "createdAt": "2026-12-01T09:01:49Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19959#issuecomment-7306113224"
-      }
-    },
-    {
-      "githubUserId": "270839819",
-      "login": "tanbopiao",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/270839819?v=4",
-      "profileUrl": "https://github.com/tanbopiao",
-      "issuesOpenedCount": 1,
-      "issueCommentsCount": 0,
-      "firstActivityAt": "2026-12-01T07:49:30Z",
-      "mostRecentActivityAt": "2026-12-01T07:49:30Z",
-      "firstIssue": {
-        "repo": "OpenHands",
-        "number": 20197,
-        "title": "fix(security): don't trust client-supplied X-Forwarded-Host when forwarding client origin to the editor proxy",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20197",
-        "createdAt": "2026-12-01T07:49:30Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands",
-        "number": 20197,
-        "title": "fix(security): don't trust client-supplied X-Forwarded-Host when forwarding client origin to the editor proxy",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20197",
-        "createdAt": "2026-12-01T07:49:30Z"
       },
       "mostRecentComment": null
     },
@@ -1658,58 +2151,6 @@
         "url": "https://github.com/OpenHands/software-agent-sdk/issues/6996",
         "createdAt": "2026-12-01T05:22:13Z",
         "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/6996#issuecomment-7301698838"
-      }
-    },
-    {
-      "githubUserId": "255516746",
-      "login": "ningsiyuan1024",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/255516746?v=4",
-      "profileUrl": "https://github.com/ningsiyuan1024",
-      "issuesOpenedCount": 0,
-      "issueCommentsCount": 4,
-      "firstActivityAt": "2026-11-25T09:51:08Z",
-      "mostRecentActivityAt": "2026-12-01T03:35:09Z",
-      "firstIssue": null,
-      "mostRecentIssue": null,
-      "mostRecentComment": {
-        "repo": "software-agent-sdk",
-        "number": 7027,
-        "title": "[Feature]: Per-Agent Profile Persistent Memory",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7027",
-        "createdAt": "2026-12-01T03:35:09Z",
-        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7027#issuecomment-7299857696"
-      }
-    },
-    {
-      "githubUserId": "255025612",
-      "login": "smolpaws",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/255025612?v=4",
-      "profileUrl": "https://github.com/smolpaws",
-      "issuesOpenedCount": 124,
-      "issueCommentsCount": 95,
-      "firstActivityAt": "2026-01-15T19:57:54Z",
-      "mostRecentActivityAt": "2026-12-01T03:34:27Z",
-      "firstIssue": {
-        "repo": "OpenHands",
-        "number": 12451,
-        "title": "test issue via api",
-        "url": "https://github.com/OpenHands/OpenHands/issues/12451",
-        "createdAt": "2026-01-15T19:57:54Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands",
-        "number": 20091,
-        "title": "Name the settings list viewport height cap",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20091",
-        "createdAt": "2026-11-26T01:10:51Z"
-      },
-      "mostRecentComment": {
-        "repo": "software-agent-sdk",
-        "number": 6627,
-        "title": "[Feature]: Tag filter and tag list for conversation search",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/6627",
-        "createdAt": "2026-12-01T03:34:27Z",
-        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/6627#issuecomment-7299845795"
       }
     },
     {
@@ -1901,26 +2342,6 @@
         "url": "https://github.com/OpenHands/OpenHands/issues/20053",
         "createdAt": "2026-11-30T03:29:43Z",
         "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20053#issuecomment-7267941137"
-      }
-    },
-    {
-      "githubUserId": "108950035",
-      "login": "Espoir-Loem",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/108950035?v=4",
-      "profileUrl": "https://github.com/Espoir-Loem",
-      "issuesOpenedCount": 0,
-      "issueCommentsCount": 1,
-      "firstActivityAt": "2026-11-29T23:53:38Z",
-      "mostRecentActivityAt": "2026-11-29T23:53:38Z",
-      "firstIssue": null,
-      "mostRecentIssue": null,
-      "mostRecentComment": {
-        "repo": "software-agent-sdk",
-        "number": 7193,
-        "title": "[Bug]: A failed metadata save after an extension install, update or uninstall leaves the folder and .installed.json out of sync",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7193",
-        "createdAt": "2026-11-29T23:53:38Z",
-        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7193#issuecomment-7264806201"
       }
     },
     {
@@ -2835,38 +3256,6 @@
       }
     },
     {
-      "githubUserId": "262621052",
-      "login": "balabommablock-cpu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/262621052?v=4",
-      "profileUrl": "https://github.com/balabommablock-cpu",
-      "issuesOpenedCount": 1,
-      "issueCommentsCount": 19,
-      "firstActivityAt": "2026-10-18T04:04:06Z",
-      "mostRecentActivityAt": "2026-11-25T11:36:31Z",
-      "firstIssue": {
-        "repo": "software-agent-sdk",
-        "number": 6110,
-        "title": "[Bug]: file_editor str_replace reports \"has been edited\" when old_str == new_str, so agents repeat the no-op",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/6110",
-        "createdAt": "2026-10-20T12:02:47Z"
-      },
-      "mostRecentIssue": {
-        "repo": "software-agent-sdk",
-        "number": 6110,
-        "title": "[Bug]: file_editor str_replace reports \"has been edited\" when old_str == new_str, so agents repeat the no-op",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/6110",
-        "createdAt": "2026-10-20T12:02:47Z"
-      },
-      "mostRecentComment": {
-        "repo": "OpenHands",
-        "number": 20070,
-        "title": "[Feature]: Show message timestamps and assistant reply duration in chat",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20070",
-        "createdAt": "2026-11-25T11:36:31Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20070#issuecomment-7161266886"
-      }
-    },
-    {
       "githubUserId": "2006720",
       "login": "tiagovilasboas",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2006720?v=4",
@@ -2962,38 +3351,6 @@
         "createdAt": "2026-11-24T23:13:23Z"
       },
       "mostRecentComment": null
-    },
-    {
-      "githubUserId": "27355296",
-      "login": "hansaplasst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/27355296?v=4",
-      "profileUrl": "https://github.com/hansaplasst",
-      "issuesOpenedCount": 1,
-      "issueCommentsCount": 1,
-      "firstActivityAt": "2026-11-20T02:41:04Z",
-      "mostRecentActivityAt": "2026-11-24T22:42:07Z",
-      "firstIssue": {
-        "repo": "software-agent-sdk",
-        "number": 7027,
-        "title": "[Feature]: Per-Agent Profile Persistent Memory",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7027",
-        "createdAt": "2026-11-20T02:41:04Z"
-      },
-      "mostRecentIssue": {
-        "repo": "software-agent-sdk",
-        "number": 7027,
-        "title": "[Feature]: Per-Agent Profile Persistent Memory",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7027",
-        "createdAt": "2026-11-20T02:41:04Z"
-      },
-      "mostRecentComment": {
-        "repo": "OpenHands",
-        "number": 19073,
-        "title": "[Feature]: Reply to a specific message in the chat",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19073",
-        "createdAt": "2026-11-24T22:42:07Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19073#issuecomment-7146542996"
-      }
     },
     {
       "githubUserId": "258521541",
@@ -4351,26 +4708,6 @@
         "url": "https://github.com/OpenHands/extensions/issues/955",
         "createdAt": "2026-11-19T15:56:38Z",
         "commentUrl": "https://github.com/OpenHands/extensions/issues/955#issuecomment-7014381423"
-      }
-    },
-    {
-      "githubUserId": "20850300",
-      "login": "yjjnls",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20850300?v=4",
-      "profileUrl": "https://github.com/yjjnls",
-      "issuesOpenedCount": 0,
-      "issueCommentsCount": 3,
-      "firstActivityAt": "2026-11-19T12:25:26Z",
-      "mostRecentActivityAt": "2026-11-19T12:26:53Z",
-      "firstIssue": null,
-      "mostRecentIssue": null,
-      "mostRecentComment": {
-        "repo": "OpenHands",
-        "number": 19018,
-        "title": "[Bug]: Provider content-blocks (prompt injection / secret detection) leave sessions unrecoverable — harness should rewrite around the block instead of replaying the identical request",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19018",
-        "createdAt": "2026-11-19T12:26:53Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19018#issuecomment-7009075021"
       }
     },
     {
@@ -7660,31 +7997,6 @@
       "mostRecentComment": null
     },
     {
-      "githubUserId": "75591147",
-      "login": "LLLLLQ-4",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/75591147?v=4",
-      "profileUrl": "https://github.com/LLLLLQ-4",
-      "issuesOpenedCount": 1,
-      "issueCommentsCount": 0,
-      "firstActivityAt": "2026-11-02T15:48:33Z",
-      "mostRecentActivityAt": "2026-11-02T15:48:33Z",
-      "firstIssue": {
-        "repo": "OpenHands",
-        "number": 19243,
-        "title": "[Feature]: Apply OpenHands tool permissions to information returned by allowed tools",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19243",
-        "createdAt": "2026-11-02T15:48:33Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands",
-        "number": 19243,
-        "title": "[Feature]: Apply OpenHands tool permissions to information returned by allowed tools",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19243",
-        "createdAt": "2026-11-02T15:48:33Z"
-      },
-      "mostRecentComment": null
-    },
-    {
       "githubUserId": "82875882",
       "login": "pcbeingused33",
       "avatarUrl": "https://avatars.githubusercontent.com/u/82875882?v=4",
@@ -10215,38 +10527,6 @@
       }
     },
     {
-      "githubUserId": "14839255",
-      "login": "doktorjw",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14839255?v=4",
-      "profileUrl": "https://github.com/doktorjw",
-      "issuesOpenedCount": 1,
-      "issueCommentsCount": 3,
-      "firstActivityAt": "2026-09-18T14:38:12Z",
-      "mostRecentActivityAt": "2026-10-19T16:23:50Z",
-      "firstIssue": {
-        "repo": "OpenHands",
-        "number": 17525,
-        "title": "[Bug]: Error generation conversation title fails prompts",
-        "url": "https://github.com/OpenHands/OpenHands/issues/17525",
-        "createdAt": "2026-09-18T14:38:12Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands",
-        "number": 17525,
-        "title": "[Bug]: Error generation conversation title fails prompts",
-        "url": "https://github.com/OpenHands/OpenHands/issues/17525",
-        "createdAt": "2026-09-18T14:38:12Z"
-      },
-      "mostRecentComment": {
-        "repo": "OpenHands",
-        "number": 18674,
-        "title": "agent-canvas 1.27.1 (latest): Automation run fails with ImportError: cannot import name 'CacheableResult' from 'mcp.types'",
-        "url": "https://github.com/OpenHands/OpenHands/issues/18674",
-        "createdAt": "2026-10-19T16:23:50Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/18674#issuecomment-6271927343"
-      }
-    },
-    {
       "githubUserId": "192895645",
       "login": "sawroop1242",
       "avatarUrl": "https://avatars.githubusercontent.com/u/192895645?v=4",
@@ -10544,26 +10824,6 @@
         "createdAt": "2026-10-17T16:17:37Z"
       },
       "mostRecentComment": null
-    },
-    {
-      "githubUserId": "327664817",
-      "login": "awss1i",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/327664817?v=4",
-      "profileUrl": "https://github.com/awss1i",
-      "issuesOpenedCount": 0,
-      "issueCommentsCount": 3,
-      "firstActivityAt": "2026-10-05T20:06:28Z",
-      "mostRecentActivityAt": "2026-10-17T15:21:23Z",
-      "firstIssue": null,
-      "mostRecentIssue": null,
-      "mostRecentComment": {
-        "repo": "OpenHands",
-        "number": 17948,
-        "title": "[Bug]: Automation detail and edit: schedule edit silently dropped, wrong run label, slow not-found page, tarball saved as .tar",
-        "url": "https://github.com/OpenHands/OpenHands/issues/17948",
-        "createdAt": "2026-10-17T15:21:23Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/17948#issuecomment-6235660242"
-      }
     },
     {
       "githubUserId": "106951049",
@@ -12258,6 +12518,26 @@
         "url": "https://github.com/OpenHands/OpenHands/issues/17386",
         "createdAt": "2026-10-08T09:10:26Z",
         "commentUrl": "https://github.com/OpenHands/OpenHands/issues/17386#issuecomment-6056589886"
+      }
+    },
+    {
+      "githubUserId": "327664817",
+      "login": "awss1i",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/327664817?v=4",
+      "profileUrl": "https://github.com/awss1i",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 2,
+      "firstActivityAt": "2026-10-05T20:06:28Z",
+      "mostRecentActivityAt": "2026-10-08T07:40:30Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 17938,
+        "title": "[Bug]: LLM and agent profile editors silently disable Save for a duplicate name, with no message",
+        "url": "https://github.com/OpenHands/OpenHands/issues/17938",
+        "createdAt": "2026-10-08T07:40:30Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/17938#issuecomment-6055120972"
       }
     },
     {
@@ -33544,16 +33824,16 @@
       "login": "jdwillard19",
       "avatarUrl": "https://avatars.githubusercontent.com/u/32650604?v=4",
       "profileUrl": "https://github.com/jdwillard19",
-      "issuesOpenedCount": 3,
+      "issuesOpenedCount": 2,
       "issueCommentsCount": 5,
-      "firstActivityAt": "2025-12-02T16:38:37Z",
+      "firstActivityAt": "2026-01-06T21:55:20Z",
       "mostRecentActivityAt": "2026-02-23T17:54:20Z",
       "firstIssue": {
-        "repo": "OpenHands-CLI",
-        "number": 155,
-        "title": "Do sandbox volume and workspace mount paths work in CLI?",
-        "url": "https://github.com/OpenHands/OpenHands-CLI/issues/155",
-        "createdAt": "2025-12-02T16:38:37Z"
+        "repo": "software-agent-sdk",
+        "number": 2418,
+        "title": "[Bug]: 500 Error when starting a conversation with a STDIO MCP server in Openhands v1.2.1",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/2418",
+        "createdAt": "2026-02-12T20:35:42Z"
       },
       "mostRecentIssue": {
         "repo": "software-agent-sdk",
@@ -37828,108 +38108,6 @@
         "title": "Dead link",
         "url": "https://github.com/OpenHands/ToM-SWE/issues/30",
         "createdAt": "2025-12-04T04:29:21Z"
-      },
-      "mostRecentComment": null
-    },
-    {
-      "githubUserId": "12116847",
-      "login": "aking13",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12116847?v=4",
-      "profileUrl": "https://github.com/aking13",
-      "issuesOpenedCount": 0,
-      "issueCommentsCount": 1,
-      "firstActivityAt": "2025-12-02T18:41:22Z",
-      "mostRecentActivityAt": "2025-12-02T18:41:22Z",
-      "firstIssue": null,
-      "mostRecentIssue": null,
-      "mostRecentComment": {
-        "repo": "software-agent-sdk",
-        "number": 1296,
-        "title": "[SDK] Windows Support",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/1296",
-        "createdAt": "2025-12-02T18:41:22Z",
-        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/1296#issuecomment-3603474025"
-      }
-    },
-    {
-      "githubUserId": "5206411",
-      "login": "Kaakati",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5206411?v=4",
-      "profileUrl": "https://github.com/Kaakati",
-      "issuesOpenedCount": 2,
-      "issueCommentsCount": 0,
-      "firstActivityAt": "2025-12-02T17:35:08Z",
-      "mostRecentActivityAt": "2025-12-02T17:40:47Z",
-      "firstIssue": {
-        "repo": "OpenHands",
-        "number": 11874,
-        "title": "[Bug]: OpenRouter free models not found.",
-        "url": "https://github.com/OpenHands/OpenHands/issues/11874",
-        "createdAt": "2025-12-02T17:35:08Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands",
-        "number": 11875,
-        "title": "[Bug]: qwen3-coder infinite loop",
-        "url": "https://github.com/OpenHands/OpenHands/issues/11875",
-        "createdAt": "2025-12-02T17:40:47Z"
-      },
-      "mostRecentComment": null
-    },
-    {
-      "githubUserId": "43581",
-      "login": "hexmode",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43581?v=4",
-      "profileUrl": "https://github.com/hexmode",
-      "issuesOpenedCount": 2,
-      "issueCommentsCount": 4,
-      "firstActivityAt": "2025-12-02T13:01:30Z",
-      "mostRecentActivityAt": "2025-12-02T15:26:18Z",
-      "firstIssue": {
-        "repo": "OpenHands-CLI",
-        "number": 157,
-        "title": "[Bug]: Resuming with argument on cli does not resume",
-        "url": "https://github.com/OpenHands/OpenHands-CLI/issues/157",
-        "createdAt": "2025-12-02T13:01:30Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands-CLI",
-        "number": 163,
-        "title": "[Bug]: tool problem",
-        "url": "https://github.com/OpenHands/OpenHands-CLI/issues/163",
-        "createdAt": "2025-12-02T15:04:54Z"
-      },
-      "mostRecentComment": {
-        "repo": "OpenHands-CLI",
-        "number": 163,
-        "title": "[Bug]: tool problem",
-        "url": "https://github.com/OpenHands/OpenHands-CLI/issues/163",
-        "createdAt": "2025-12-02T15:26:18Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands-CLI/issues/163#issuecomment-3617100249"
-      }
-    },
-    {
-      "githubUserId": "181118233",
-      "login": "dylanevans-simplesalt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/181118233?v=4",
-      "profileUrl": "https://github.com/dylanevans-simplesalt",
-      "issuesOpenedCount": 1,
-      "issueCommentsCount": 0,
-      "firstActivityAt": "2025-12-02T12:25:43Z",
-      "mostRecentActivityAt": "2025-12-02T12:25:43Z",
-      "firstIssue": {
-        "repo": "OpenHands",
-        "number": 11867,
-        "title": "No Comments mode?",
-        "url": "https://github.com/OpenHands/OpenHands/issues/11867",
-        "createdAt": "2025-12-02T12:25:43Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands",
-        "number": 11867,
-        "title": "No Comments mode?",
-        "url": "https://github.com/OpenHands/OpenHands/issues/11867",
-        "createdAt": "2025-12-02T12:25:43Z"
       },
       "mostRecentComment": null
     }
