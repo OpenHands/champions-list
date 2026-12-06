@@ -1,11 +1,24 @@
 {
-  "generatedAt": "2026-12-05T04:03:06.748Z",
+  "generatedAt": "2026-12-06T04:03:04.461Z",
   "organization": "OpenHands",
   "repoCount": 62,
   "scannedRepoCount": 62,
-  "totalMergedPrs": 3660,
+  "totalMergedPrs": 3661,
   "skippedRepos": [],
   "recentMergedPrs": [
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7301,
+        "title": "docs(verify): map maintenance 2026-12-05",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7301",
+        "mergedAt": "2026-12-05T18:05:39Z"
+      }
+    },
     {
       "githubUserId": "360430079",
       "login": "reedhopkins-openhands",
@@ -772,22 +785,88 @@
         "url": "https://github.com/OpenHands/OpenHands/pull/18429",
         "mergedAt": "2026-11-23T18:06:58Z"
       }
-    },
+    }
+  ],
+  "contributors": [
     {
       "githubUserId": "6080905",
       "login": "enyst",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
       "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
+      "firstMergedPr": {
         "repo": "OpenHands",
-        "number": 19049,
-        "title": "docs(verify-openhands): smoke every app in the extensions catalog",
-        "url": "https://github.com/OpenHands/OpenHands/pull/19049",
-        "mergedAt": "2026-11-23T17:44:17Z"
+        "number": 232,
+        "title": "Make lint happy",
+        "url": "https://github.com/OpenHands/OpenHands/pull/232",
+        "mergedAt": "2024-03-27T03:03:23Z"
+      },
+      "mostRecentMergedPr": {
+        "repo": "software-agent-sdk",
+        "number": 7301,
+        "title": "docs(verify): map maintenance 2026-12-05",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7301",
+        "mergedAt": "2026-12-05T18:05:39Z"
+      },
+      "totalMergedPrs": 1334,
+      "contributionYears": [
+        "2026",
+        "2025",
+        "2024"
+      ],
+      "yearly": {
+        "2024": {
+          "totalMergedPrs": 152,
+          "firstMergedPr": {
+            "repo": "OpenHands",
+            "number": 232,
+            "title": "Make lint happy",
+            "url": "https://github.com/OpenHands/OpenHands/pull/232",
+            "mergedAt": "2024-03-27T03:03:23Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "OpenHands",
+            "number": 5948,
+            "title": "Load the event stream fix after it's no longer a dataclass",
+            "url": "https://github.com/OpenHands/OpenHands/pull/5948",
+            "mergedAt": "2024-12-31T22:03:57Z"
+          }
+        },
+        "2025": {
+          "totalMergedPrs": 286,
+          "firstMergedPr": {
+            "repo": "OpenHands",
+            "number": 5992,
+            "title": "Enable/disable function calling by user configuration",
+            "url": "https://github.com/OpenHands/OpenHands/pull/5992",
+            "mergedAt": "2025-01-03T00:40:49Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "OpenHands",
+            "number": 12165,
+            "title": "chore: Mark V0 legacy files with clear headers and V1 pointers",
+            "url": "https://github.com/OpenHands/OpenHands/pull/12165",
+            "mergedAt": "2025-12-29T23:21:29Z"
+          }
+        },
+        "2026": {
+          "totalMergedPrs": 896,
+          "firstMergedPr": {
+            "repo": "OpenHands",
+            "number": 12234,
+            "title": "Remove VSCode extension integration from OpenHands repo",
+            "url": "https://github.com/OpenHands/OpenHands/pull/12234",
+            "mergedAt": "2026-01-01T18:28:05Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "software-agent-sdk",
+            "number": 7301,
+            "title": "docs(verify): map maintenance 2026-12-05",
+            "url": "https://github.com/OpenHands/software-agent-sdk/pull/7301",
+            "mergedAt": "2026-12-05T18:05:39Z"
+          }
+        }
       }
-    }
-  ],
-  "contributors": [
+    },
     {
       "githubUserId": "360430079",
       "login": "reedhopkins-openhands",
@@ -870,85 +949,6 @@
             "title": "fix(runtime): suppress service restarts during stack shutdown",
             "url": "https://github.com/OpenHands/OpenHands/pull/19387",
             "mergedAt": "2026-12-05T02:15:59Z"
-          }
-        }
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "firstMergedPr": {
-        "repo": "OpenHands",
-        "number": 232,
-        "title": "Make lint happy",
-        "url": "https://github.com/OpenHands/OpenHands/pull/232",
-        "mergedAt": "2024-03-27T03:03:23Z"
-      },
-      "mostRecentMergedPr": {
-        "repo": "OpenHands",
-        "number": 20005,
-        "title": "fix(chat): raise hook event detail labels to AA contrast on dark themes",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20005",
-        "mergedAt": "2026-12-05T02:15:53Z"
-      },
-      "totalMergedPrs": 1333,
-      "contributionYears": [
-        "2026",
-        "2025",
-        "2024"
-      ],
-      "yearly": {
-        "2024": {
-          "totalMergedPrs": 152,
-          "firstMergedPr": {
-            "repo": "OpenHands",
-            "number": 232,
-            "title": "Make lint happy",
-            "url": "https://github.com/OpenHands/OpenHands/pull/232",
-            "mergedAt": "2024-03-27T03:03:23Z"
-          },
-          "mostRecentMergedPr": {
-            "repo": "OpenHands",
-            "number": 5948,
-            "title": "Load the event stream fix after it's no longer a dataclass",
-            "url": "https://github.com/OpenHands/OpenHands/pull/5948",
-            "mergedAt": "2024-12-31T22:03:57Z"
-          }
-        },
-        "2025": {
-          "totalMergedPrs": 286,
-          "firstMergedPr": {
-            "repo": "OpenHands",
-            "number": 5992,
-            "title": "Enable/disable function calling by user configuration",
-            "url": "https://github.com/OpenHands/OpenHands/pull/5992",
-            "mergedAt": "2025-01-03T00:40:49Z"
-          },
-          "mostRecentMergedPr": {
-            "repo": "OpenHands",
-            "number": 12165,
-            "title": "chore: Mark V0 legacy files with clear headers and V1 pointers",
-            "url": "https://github.com/OpenHands/OpenHands/pull/12165",
-            "mergedAt": "2025-12-29T23:21:29Z"
-          }
-        },
-        "2026": {
-          "totalMergedPrs": 895,
-          "firstMergedPr": {
-            "repo": "OpenHands",
-            "number": 12234,
-            "title": "Remove VSCode extension integration from OpenHands repo",
-            "url": "https://github.com/OpenHands/OpenHands/pull/12234",
-            "mergedAt": "2026-01-01T18:28:05Z"
-          },
-          "mostRecentMergedPr": {
-            "repo": "OpenHands",
-            "number": 20005,
-            "title": "fix(chat): raise hook event detail labels to AA contrast on dark themes",
-            "url": "https://github.com/OpenHands/OpenHands/pull/20005",
-            "mergedAt": "2026-12-05T02:15:53Z"
           }
         }
       }
@@ -6317,7 +6317,7 @@
     {
       "githubUserId": "623198",
       "login": "alkank",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/623198?u=268e0d488dd43bc70f2334fcf1064a5e0e7153e1&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/623198?u=ea8cdceebe72bffcb8cb412b78b83b8012555ba7&v=4",
       "profileUrl": "https://github.com/alkank",
       "firstMergedPr": {
         "repo": "OpenHands",
