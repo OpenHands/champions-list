@@ -10,14 +10,14 @@ This repository powers a lightweight, searchable contributor directory that:
 
 ## Contributor Directory
 
-The directory currently shows **723** visible contributors across **62** public repos, representing **3679** merged PRs.
+The directory currently shows **724** visible contributors across **62** public repos, representing **3706** merged PRs.
 
-A few recently active contributors: @enyst, @c2-07, @tahabehzad, @niebloomj, @oleksii-tumanov, @smolpaws.
+A few recently active contributors: @enyst, @parkermerritt05, @c2-07, @tahabehzad, @niebloomj, @oleksii-tumanov.
 
 The full searchable directory lives in the app in this repository. Want to add your full name, add a note about what you worked on, or hide your public entry? Open a PR using the templates in `.github/PULL_REQUEST_TEMPLATE/` or edit `data/contributors.overrides.json`.
 
-_Last synced: 2026-12-07_
+_Last synced: 2026-12-08_
 
 ## Contributor Wall
 
-<img src="https://champions-list.vercel.app/contributor-wall.svg?v=2026-12-07" alt="OpenHands Champions contributor avatar wall" />
+<img src="https://champions-list.vercel.app/contributor-wall.svg?v=2026-12-08" alt="OpenHands Champions contributor avatar wall" />

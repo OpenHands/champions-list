@@ -1,11 +1,362 @@
 {
-  "generatedAt": "2026-12-07T04:03:43.642Z",
+  "generatedAt": "2026-12-08T04:03:25.501Z",
   "organization": "OpenHands",
   "repoCount": 62,
   "scannedRepoCount": 62,
-  "totalMergedPrs": 3679,
+  "totalMergedPrs": 3706,
   "skippedRepos": [],
   "recentMergedPrs": [
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20442,
+        "title": "fix(events): take event source and execution status from the typescript-client",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20442",
+        "mergedAt": "2026-12-08T03:23:52Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "extensions",
+        "number": 1043,
+        "title": "chore(skills): re-sync openhands-sdk skill with the docs index",
+        "url": "https://github.com/OpenHands/extensions/pull/1043",
+        "mergedAt": "2026-12-08T02:21:28Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "automation",
+        "number": 851,
+        "title": "fix: refuse git sync edits that move a draft artifact out of DRAFT",
+        "url": "https://github.com/OpenHands/automation/pull/851",
+        "mergedAt": "2026-12-08T02:10:38Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7388,
+        "title": "fix(agent-server): retry Dockerfile release downloads on any curl error",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7388",
+        "mergedAt": "2026-12-08T01:54:30Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "extensions",
+        "number": 1042,
+        "title": "ci: run pr and PR Artifacts on pull_request",
+        "url": "https://github.com/OpenHands/extensions/pull/1042",
+        "mergedAt": "2026-12-08T01:52:55Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "automation",
+        "number": 858,
+        "title": "ci: run pr and PR Artifacts on pull_request",
+        "url": "https://github.com/OpenHands/automation/pull/858",
+        "mergedAt": "2026-12-08T01:51:33Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7340,
+        "title": "fix(sdk): mask overlapping secret occurrences in full",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7340",
+        "mergedAt": "2026-12-08T00:21:02Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 6677,
+        "title": "fix(llm): treat a Responses stream without a completed event as no response",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6677",
+        "mergedAt": "2026-12-08T00:15:06Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 6754,
+        "title": "fix(agent-server): resume without tools whose module can no longer be imported",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6754",
+        "mergedAt": "2026-12-08T00:14:48Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "automation",
+        "number": 576,
+        "title": "fix: make SQLite migrations atomic and repair partial 029/030 states",
+        "url": "https://github.com/OpenHands/automation/pull/576",
+        "mergedAt": "2026-12-07T23:41:56Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 5949,
+        "title": "fix(agent-server): report deferred_init true from initialized deferred pods",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/5949",
+        "mergedAt": "2026-12-07T23:40:49Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 6673,
+        "title": "fix(terminal): keep the terminal type and shell on reset",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6673",
+        "mergedAt": "2026-12-07T23:37:45Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 6675,
+        "title": "fix(task): keep the parent's prompt cache key when resuming a task",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6675",
+        "mergedAt": "2026-12-07T23:36:42Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20313,
+        "title": "fix(home): keep pinned automations beyond the 20 newest on the dashboard",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20313",
+        "mergedAt": "2026-12-07T23:33:07Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20314,
+        "title": "docs(verify-openhands): map maintenance 2026-12-05",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20314",
+        "mergedAt": "2026-12-07T23:32:39Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 6665,
+        "title": "fix(conversation): stop run() when a step ends in ERROR without raising",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6665",
+        "mergedAt": "2026-12-07T23:27:16Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20408,
+        "title": "feat(projects): start a new project from an existing conversation",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20408",
+        "mergedAt": "2026-12-07T22:18:04Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20407,
+        "title": "feat(projects): turn a conversation into a project",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20407",
+        "mergedAt": "2026-12-07T20:36:06Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "automation",
+        "number": 849,
+        "title": "fix: release conversation subjects when queued runs are cancelled or skipped",
+        "url": "https://github.com/OpenHands/automation/pull/849",
+        "mergedAt": "2026-12-07T20:13:05Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7337,
+        "title": "Projects: start a project from an existing conversation",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7337",
+        "mergedAt": "2026-12-07T20:07:48Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7339,
+        "title": "fix(ts-client): mask rotated and overlapping secrets in SecretRegistry",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7339",
+        "mergedAt": "2026-12-07T20:04:23Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "automation",
+        "number": 850,
+        "title": "fix: scope template re-enable to installs the caller can see and that run for them",
+        "url": "https://github.com/OpenHands/automation/pull/850",
+        "mergedAt": "2026-12-07T20:01:38Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "automation",
+        "number": 848,
+        "title": "fix: normalize outcome datetimes to UTC before binding or storing",
+        "url": "https://github.com/OpenHands/automation/pull/848",
+        "mergedAt": "2026-12-07T19:56:13Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "automation",
+        "number": 840,
+        "title": "docs(verify-automation): correct map drift from the 2026-12-06 replay",
+        "url": "https://github.com/OpenHands/automation/pull/840",
+        "mergedAt": "2026-12-07T19:56:04Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20387,
+        "title": "fix(projects): scope creation to its backend and recover failed loads",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20387",
+        "mergedAt": "2026-12-07T14:54:00Z"
+      }
+    },
+    {
+      "githubUserId": "212143377",
+      "login": "parkermerritt05",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/212143377?u=18ad176beb21194fb214ac5f3c92d6a49ae6f327&v=4",
+      "profileUrl": "https://github.com/parkermerritt05",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20211,
+        "title": "fix: checklist server persistence",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20211",
+        "mergedAt": "2026-12-07T14:48:38Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20411,
+        "title": "ci: run pr, PR Artifacts and release ready on pull_request",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20411",
+        "mergedAt": "2026-12-07T14:24:22Z"
+      }
+    },
     {
       "githubUserId": "6080905",
       "login": "enyst",
@@ -434,357 +785,6 @@
         "url": "https://github.com/OpenHands/OpenHands/pull/20226",
         "mergedAt": "2026-12-03T13:37:03Z"
       }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7253,
-        "title": "docs(verify): map maintenance 2026-12-02",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7253",
-        "mergedAt": "2026-12-03T13:36:08Z"
-      }
-    },
-    {
-      "githubUserId": "294240611",
-      "login": "dylan-openhands",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/294240611?u=91855578897f10370e0aa9613111450dd66daeaf&v=4",
-      "profileUrl": "https://github.com/dylan-openhands",
-      "pullRequest": {
-        "repo": "OpenHands-Cloud",
-        "number": 1709,
-        "title": "feat(runtime-api): expose sandbox pod labels and annotations [PLTF-4100]",
-        "url": "https://github.com/OpenHands/OpenHands-Cloud/pull/1709",
-        "mergedAt": "2026-12-03T00:47:03Z"
-      }
-    },
-    {
-      "githubUserId": "255025612",
-      "login": "smolpaws",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/255025612?u=c1984947859aac74d2e2485913b4a85aad76dd97&v=4",
-      "profileUrl": "https://github.com/smolpaws",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20235,
-        "title": "refactor: name MCP logo image inset",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20235",
-        "mergedAt": "2026-12-02T23:04:39Z"
-      }
-    },
-    {
-      "githubUserId": "255025612",
-      "login": "smolpaws",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/255025612?u=c1984947859aac74d2e2485913b4a85aad76dd97&v=4",
-      "profileUrl": "https://github.com/smolpaws",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20234,
-        "title": "refactor: name image lightbox viewport bounds",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20234",
-        "mergedAt": "2026-12-02T22:57:03Z"
-      }
-    },
-    {
-      "githubUserId": "255025612",
-      "login": "smolpaws",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/255025612?u=c1984947859aac74d2e2485913b4a85aad76dd97&v=4",
-      "profileUrl": "https://github.com/smolpaws",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20093,
-        "title": "refactor: name settings list viewport height",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20093",
-        "mergedAt": "2026-12-02T22:44:58Z"
-      }
-    },
-    {
-      "githubUserId": "255025612",
-      "login": "smolpaws",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/255025612?u=c1984947859aac74d2e2485913b4a85aad76dd97&v=4",
-      "profileUrl": "https://github.com/smolpaws",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20092,
-        "title": "refactor: name Home launcher viewport spacing",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20092",
-        "mergedAt": "2026-12-02T22:44:09Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7226,
-        "title": "docs(verify): map maintenance 2026-12-01",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7226",
-        "mergedAt": "2026-12-02T05:20:25Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20204,
-        "title": "docs(verify-openhands): map maintenance 2026-12-01",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20204",
-        "mergedAt": "2026-12-02T05:19:21Z"
-      }
-    },
-    {
-      "githubUserId": "6276503",
-      "login": "cexplayer01",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6276503?v=4",
-      "profileUrl": "https://github.com/cexplayer01",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 19862,
-        "title": "test(verify-openhands): wait for both heartbeat files in the service pause test",
-        "url": "https://github.com/OpenHands/OpenHands/pull/19862",
-        "mergedAt": "2026-11-30T19:50:23Z"
-      }
-    },
-    {
-      "githubUserId": "326526894",
-      "login": "ella-ai-labs",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/326526894?v=4",
-      "profileUrl": "https://github.com/ella-ai-labs",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20147,
-        "title": "fix(onboarding): show backend check step when Agent Server is unreachable on first run",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20147",
-        "mergedAt": "2026-11-30T14:23:42Z"
-      }
-    },
-    {
-      "githubUserId": "67886761",
-      "login": "ShiHuiwen-creat",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/67886761?u=855a9b8e6df64e512010a9ec6be7f0dac0893fd8&v=4",
-      "profileUrl": "https://github.com/ShiHuiwen-creat",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 16227,
-        "title": "docs: clarify quickstart URLs and next steps",
-        "url": "https://github.com/OpenHands/OpenHands/pull/16227",
-        "mergedAt": "2026-11-30T13:47:53Z"
-      }
-    },
-    {
-      "githubUserId": "212128834",
-      "login": "onatozmenn",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/212128834?u=1050266d9d7f1866fd489bb6a5d9d5a431ed0928&v=4",
-      "profileUrl": "https://github.com/onatozmenn",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 6435,
-        "title": "fix(agent-server): fail closed when settings.json is unreadable",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6435",
-        "mergedAt": "2026-11-30T13:40:32Z"
-      }
-    },
-    {
-      "githubUserId": "238637833",
-      "login": "Forest537",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/238637833?u=2c3837c0c2cb8afeac9205d86cf213bfbfd73546&v=4",
-      "profileUrl": "https://github.com/Forest537",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7143,
-        "title": "fix(agent-server): ship Node 24.22.3 in every bundled runtime",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7143",
-        "mergedAt": "2026-11-30T13:39:07Z"
-      }
-    },
-    {
-      "githubUserId": "48838008",
-      "login": "GoGennady",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48838008?u=4f13ff1508c85a10ce3c0b0772e834db04398265&v=4",
-      "profileUrl": "https://github.com/GoGennady",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 6849,
-        "title": "fix(sdk): keep a pause that lands while run() is starting",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6849",
-        "mergedAt": "2026-11-30T13:05:02Z"
-      }
-    },
-    {
-      "githubUserId": "91446947",
-      "login": "Aniketchavan7",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/91446947?u=8545c3f7d4e60169f797be848698882cbeb47b38&v=4",
-      "profileUrl": "https://github.com/Aniketchavan7",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 19913,
-        "title": "fix(mcp): align SHTTP server timeout unit between form and FastMCP (#19904)",
-        "url": "https://github.com/OpenHands/OpenHands/pull/19913",
-        "mergedAt": "2026-11-30T10:31:10Z"
-      }
-    },
-    {
-      "githubUserId": "132591575",
-      "login": "luciano665",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/132591575?u=2ab88ee05e7c83d444c343fc3f2dc827f85eca46&v=4",
-      "profileUrl": "https://github.com/luciano665",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7161,
-        "title": "fix(conversation): condense without running actions awaiting confirmation",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7161",
-        "mergedAt": "2026-11-30T09:57:33Z"
-      }
-    },
-    {
-      "githubUserId": "351996406",
-      "login": "Shanmukh-l33t",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/351996406?u=ad5cef5689012d613160cf9c0207fd184d7d81cc&v=4",
-      "profileUrl": "https://github.com/Shanmukh-l33t",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 19950,
-        "title": "fix: forward the client origin to the editor proxy",
-        "url": "https://github.com/OpenHands/OpenHands/pull/19950",
-        "mergedAt": "2026-11-30T09:55:16Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20171,
-        "title": "docs(verify-openhands): map maintenance 2026-11-30",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20171",
-        "mergedAt": "2026-11-30T09:53:48Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7204,
-        "title": "docs(verify): map maintenance 2026-11-30",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7204",
-        "mergedAt": "2026-11-30T09:31:19Z"
-      }
-    },
-    {
-      "githubUserId": "35493221",
-      "login": "LeizhenZhang",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/35493221?v=4",
-      "profileUrl": "https://github.com/LeizhenZhang",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 19930,
-        "title": "fix(markdown): parse long GFM tables in linear time",
-        "url": "https://github.com/OpenHands/OpenHands/pull/19930",
-        "mergedAt": "2026-11-30T09:14:59Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20150,
-        "title": "fix(diff-viewer): drop the empty gutter menu that outlives the editor",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20150",
-        "mergedAt": "2026-11-29T19:38:50Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20149,
-        "title": "docs(verify-openhands): map maintenance 2026-11-29",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20149",
-        "mergedAt": "2026-11-29T14:36:34Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7184,
-        "title": "fix(llm): resolve hyphenated deepseek-v4-1-flash ids as vision-capable",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7184",
-        "mergedAt": "2026-11-29T14:29:52Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7185,
-        "title": "docs(verify): map maintenance 2026-11-28",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7185",
-        "mergedAt": "2026-11-29T14:29:31Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20127,
-        "title": "docs(verify-openhands): map maintenance 2026-11-27",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20127",
-        "mergedAt": "2026-11-28T08:57:22Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7170,
-        "title": "docs(verify): map maintenance 2026-11-27",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7170",
-        "mergedAt": "2026-11-27T09:30:45Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20096,
-        "title": "docs(verify-openhands): map maintenance 2026-11-26",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20096",
-        "mergedAt": "2026-11-27T08:56:44Z"
-      }
     }
   ],
   "contributors": [
@@ -801,13 +801,13 @@
         "mergedAt": "2024-03-27T03:03:23Z"
       },
       "mostRecentMergedPr": {
-        "repo": "software-agent-sdk",
-        "number": 7361,
-        "title": "ci: move PR Artifacts and labeled test and eval runs to pull_request",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7361",
-        "mergedAt": "2026-12-07T02:03:14Z"
+        "repo": "OpenHands",
+        "number": 20442,
+        "title": "fix(events): take event source and execution status from the typescript-client",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20442",
+        "mergedAt": "2026-12-08T03:23:52Z"
       },
-      "totalMergedPrs": 1347,
+      "totalMergedPrs": 1373,
       "contributionYears": [
         "2026",
         "2025",
@@ -849,7 +849,7 @@
           }
         },
         "2026": {
-          "totalMergedPrs": 909,
+          "totalMergedPrs": 935,
           "firstMergedPr": {
             "repo": "OpenHands",
             "number": 12234,
@@ -858,11 +858,54 @@
             "mergedAt": "2026-01-01T18:28:05Z"
           },
           "mostRecentMergedPr": {
-            "repo": "software-agent-sdk",
-            "number": 7361,
-            "title": "ci: move PR Artifacts and labeled test and eval runs to pull_request",
-            "url": "https://github.com/OpenHands/software-agent-sdk/pull/7361",
-            "mergedAt": "2026-12-07T02:03:14Z"
+            "repo": "OpenHands",
+            "number": 20442,
+            "title": "fix(events): take event source and execution status from the typescript-client",
+            "url": "https://github.com/OpenHands/OpenHands/pull/20442",
+            "mergedAt": "2026-12-08T03:23:52Z"
+          }
+        }
+      }
+    },
+    {
+      "githubUserId": "212143377",
+      "login": "parkermerritt05",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/212143377?u=18ad176beb21194fb214ac5f3c92d6a49ae6f327&v=4",
+      "profileUrl": "https://github.com/parkermerritt05",
+      "firstMergedPr": {
+        "repo": "OpenHands",
+        "number": 20211,
+        "title": "fix: checklist server persistence",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20211",
+        "mergedAt": "2026-12-07T14:48:38Z"
+      },
+      "mostRecentMergedPr": {
+        "repo": "OpenHands",
+        "number": 20211,
+        "title": "fix: checklist server persistence",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20211",
+        "mergedAt": "2026-12-07T14:48:38Z"
+      },
+      "totalMergedPrs": 1,
+      "contributionYears": [
+        "2026"
+      ],
+      "yearly": {
+        "2026": {
+          "totalMergedPrs": 1,
+          "firstMergedPr": {
+            "repo": "OpenHands",
+            "number": 20211,
+            "title": "fix: checklist server persistence",
+            "url": "https://github.com/OpenHands/OpenHands/pull/20211",
+            "mergedAt": "2026-12-07T14:48:38Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "OpenHands",
+            "number": 20211,
+            "title": "fix: checklist server persistence",
+            "url": "https://github.com/OpenHands/OpenHands/pull/20211",
+            "mergedAt": "2026-12-07T14:48:38Z"
           }
         }
       }
@@ -12087,7 +12130,7 @@
     {
       "githubUserId": "169234180",
       "login": "LarytheLord",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/169234180?u=cf810a2a14b0e2bdc3aeea9e5320d0197fb6cc23&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/169234180?u=3f0dec92d783a33c4b9e705216648b0f90d36558&v=4",
       "profileUrl": "https://github.com/LarytheLord",
       "firstMergedPr": {
         "repo": "OpenHands",
@@ -19501,9 +19544,9 @@
     },
     {
       "githubUserId": "128987046",
-      "login": "Mahdiglm",
+      "login": "MXDIV",
       "avatarUrl": "https://avatars.githubusercontent.com/u/128987046?u=b64c96651ba50db36838b489ff5af5652b79f9d3&v=4",
-      "profileUrl": "https://github.com/Mahdiglm",
+      "profileUrl": "https://github.com/MXDIV",
       "firstMergedPr": {
         "repo": "OpenHands",
         "number": 8802,
