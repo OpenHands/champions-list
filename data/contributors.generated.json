@@ -1,11 +1,154 @@
 {
-  "generatedAt": "2026-12-11T04:03:56.378Z",
+  "generatedAt": "2026-12-12T04:06:09.204Z",
   "organization": "OpenHands",
   "repoCount": 63,
   "scannedRepoCount": 63,
-  "totalMergedPrs": 3739,
+  "totalMergedPrs": 3750,
   "skippedRepos": [],
   "recentMergedPrs": [
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20596,
+        "title": "fix(automations): wrap long event source names in their card and the Delete dialog",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20596",
+        "mergedAt": "2026-12-11T19:50:11Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20598,
+        "title": "fix(chat): keep Show Agent Tools & Metadata off Home after leaving a conversation",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20598",
+        "mergedAt": "2026-12-11T19:50:06Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20599,
+        "title": "docs(verify-openhands): map maintenance 2026-12-11",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20599",
+        "mergedAt": "2026-12-11T19:32:17Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7477,
+        "title": "docs(verify): map maintenance 2026-12-11",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7477",
+        "mergedAt": "2026-12-11T17:09:29Z"
+      }
+    },
+    {
+      "githubUserId": "360430079",
+      "login": "reedhopkins-openhands",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/360430079?v=4",
+      "profileUrl": "https://github.com/reedhopkins-openhands",
+      "pullRequest": {
+        "repo": "enterprise",
+        "number": 1700,
+        "title": "feat(storage): move gateway settings to the gateway_config table (OHE-4308)",
+        "url": "https://github.com/OpenHands/enterprise/pull/1700",
+        "mergedAt": "2026-12-11T16:26:55Z"
+      }
+    },
+    {
+      "githubUserId": "360430079",
+      "login": "reedhopkins-openhands",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/360430079?v=4",
+      "profileUrl": "https://github.com/reedhopkins-openhands",
+      "pullRequest": {
+        "repo": "enterprise",
+        "number": 1696,
+        "title": "feat(llm-gateway): add the gateway contract and generic driver (OHE-4308)",
+        "url": "https://github.com/OpenHands/enterprise/pull/1696",
+        "mergedAt": "2026-12-11T16:26:43Z"
+      }
+    },
+    {
+      "githubUserId": "172207405",
+      "login": "aribaskagan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/172207405?u=6bc64f61901db747888cfe72d3a59a7cf01900a2&v=4",
+      "profileUrl": "https://github.com/aribaskagan",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 6804,
+        "title": "fix(agent-server): ignore empty VS Code tkn on resource requests",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6804",
+        "mergedAt": "2026-12-11T14:43:14Z"
+      }
+    },
+    {
+      "githubUserId": "290594480",
+      "login": "zsicheng0214",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/290594480?u=cf1a8afb12a154f2451f97f6c4512a868331eda2&v=4",
+      "profileUrl": "https://github.com/zsicheng0214",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7001,
+        "title": "fix(tools/task): fail closed on sub-agent WAITING_FOR_CONFIRMATION without handler and inherit security_analyzer",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7001",
+        "mergedAt": "2026-12-11T14:09:44Z"
+      }
+    },
+    {
+      "githubUserId": "180249289",
+      "login": "wycocoyu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/180249289?u=e1aacbbfc393927b26e844889f6216ab9b88caf8&v=4",
+      "profileUrl": "https://github.com/wycocoyu",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20431,
+        "title": "fix(desktop): validate config/defaults.json and decouple port hint from config errors",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20431",
+        "mergedAt": "2026-12-11T12:14:11Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20595,
+        "title": "fix(automations): label the webhook URL plainly in Edit event source",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20595",
+        "mergedAt": "2026-12-11T11:12:02Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20552,
+        "title": "feat(projects): keep Projects' own profiles out of normal conversations' pickers",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20552",
+        "mergedAt": "2026-12-11T04:30:17Z"
+      }
+    },
     {
       "githubUserId": "6080905",
       "login": "enyst",
@@ -642,149 +785,6 @@
         "url": "https://github.com/OpenHands/software-agent-sdk/pull/6665",
         "mergedAt": "2026-12-07T23:27:16Z"
       }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20408,
-        "title": "feat(projects): start a new project from an existing conversation",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20408",
-        "mergedAt": "2026-12-07T22:18:04Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20407,
-        "title": "feat(projects): turn a conversation into a project",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20407",
-        "mergedAt": "2026-12-07T20:36:06Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "automation",
-        "number": 849,
-        "title": "fix: release conversation subjects when queued runs are cancelled or skipped",
-        "url": "https://github.com/OpenHands/automation/pull/849",
-        "mergedAt": "2026-12-07T20:13:05Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7337,
-        "title": "Projects: start a project from an existing conversation",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7337",
-        "mergedAt": "2026-12-07T20:07:48Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7339,
-        "title": "fix(ts-client): mask rotated and overlapping secrets in SecretRegistry",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7339",
-        "mergedAt": "2026-12-07T20:04:23Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "automation",
-        "number": 850,
-        "title": "fix: scope template re-enable to installs the caller can see and that run for them",
-        "url": "https://github.com/OpenHands/automation/pull/850",
-        "mergedAt": "2026-12-07T20:01:38Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "automation",
-        "number": 848,
-        "title": "fix: normalize outcome datetimes to UTC before binding or storing",
-        "url": "https://github.com/OpenHands/automation/pull/848",
-        "mergedAt": "2026-12-07T19:56:13Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "automation",
-        "number": 840,
-        "title": "docs(verify-automation): correct map drift from the 2026-12-06 replay",
-        "url": "https://github.com/OpenHands/automation/pull/840",
-        "mergedAt": "2026-12-07T19:56:04Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20387,
-        "title": "fix(projects): scope creation to its backend and recover failed loads",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20387",
-        "mergedAt": "2026-12-07T14:54:00Z"
-      }
-    },
-    {
-      "githubUserId": "212143377",
-      "login": "parkermerritt05",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/212143377?u=18ad176beb21194fb214ac5f3c92d6a49ae6f327&v=4",
-      "profileUrl": "https://github.com/parkermerritt05",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20211,
-        "title": "fix: checklist server persistence",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20211",
-        "mergedAt": "2026-12-07T14:48:38Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20411,
-        "title": "ci: run pr, PR Artifacts and release ready on pull_request",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20411",
-        "mergedAt": "2026-12-07T14:24:22Z"
-      }
     }
   ],
   "contributors": [
@@ -802,12 +802,12 @@
       },
       "mostRecentMergedPr": {
         "repo": "OpenHands",
-        "number": 20555,
-        "title": "fix(agents): keep LLM names clear of the Default radio on phones",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20555",
-        "mergedAt": "2026-12-10T23:39:58Z"
+        "number": 20596,
+        "title": "fix(automations): wrap long event source names in their card and the Delete dialog",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20596",
+        "mergedAt": "2026-12-11T19:50:11Z"
       },
-      "totalMergedPrs": 1400,
+      "totalMergedPrs": 1406,
       "contributionYears": [
         "2026",
         "2025",
@@ -849,7 +849,7 @@
           }
         },
         "2026": {
-          "totalMergedPrs": 962,
+          "totalMergedPrs": 968,
           "firstMergedPr": {
             "repo": "OpenHands",
             "number": 12234,
@@ -859,10 +859,182 @@
           },
           "mostRecentMergedPr": {
             "repo": "OpenHands",
-            "number": 20555,
-            "title": "fix(agents): keep LLM names clear of the Default radio on phones",
-            "url": "https://github.com/OpenHands/OpenHands/pull/20555",
-            "mergedAt": "2026-12-10T23:39:58Z"
+            "number": 20596,
+            "title": "fix(automations): wrap long event source names in their card and the Delete dialog",
+            "url": "https://github.com/OpenHands/OpenHands/pull/20596",
+            "mergedAt": "2026-12-11T19:50:11Z"
+          }
+        }
+      }
+    },
+    {
+      "githubUserId": "360430079",
+      "login": "reedhopkins-openhands",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/360430079?v=4",
+      "profileUrl": "https://github.com/reedhopkins-openhands",
+      "firstMergedPr": {
+        "repo": "docs",
+        "number": 1232,
+        "title": "docs(enterprise): add Sandbox Specs guide, update related docs",
+        "url": "https://github.com/OpenHands/docs/pull/1232",
+        "mergedAt": "2026-12-05T02:47:08Z"
+      },
+      "mostRecentMergedPr": {
+        "repo": "enterprise",
+        "number": 1700,
+        "title": "feat(storage): move gateway settings to the gateway_config table (OHE-4308)",
+        "url": "https://github.com/OpenHands/enterprise/pull/1700",
+        "mergedAt": "2026-12-11T16:26:55Z"
+      },
+      "totalMergedPrs": 5,
+      "contributionYears": [
+        "2026"
+      ],
+      "yearly": {
+        "2026": {
+          "totalMergedPrs": 5,
+          "firstMergedPr": {
+            "repo": "docs",
+            "number": 1232,
+            "title": "docs(enterprise): add Sandbox Specs guide, update related docs",
+            "url": "https://github.com/OpenHands/docs/pull/1232",
+            "mergedAt": "2026-12-05T02:47:08Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "enterprise",
+            "number": 1700,
+            "title": "feat(storage): move gateway settings to the gateway_config table (OHE-4308)",
+            "url": "https://github.com/OpenHands/enterprise/pull/1700",
+            "mergedAt": "2026-12-11T16:26:55Z"
+          }
+        }
+      }
+    },
+    {
+      "githubUserId": "172207405",
+      "login": "aribaskagan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/172207405?u=6bc64f61901db747888cfe72d3a59a7cf01900a2&v=4",
+      "profileUrl": "https://github.com/aribaskagan",
+      "firstMergedPr": {
+        "repo": "software-agent-sdk",
+        "number": 6804,
+        "title": "fix(agent-server): ignore empty VS Code tkn on resource requests",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6804",
+        "mergedAt": "2026-12-11T14:43:14Z"
+      },
+      "mostRecentMergedPr": {
+        "repo": "software-agent-sdk",
+        "number": 6804,
+        "title": "fix(agent-server): ignore empty VS Code tkn on resource requests",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6804",
+        "mergedAt": "2026-12-11T14:43:14Z"
+      },
+      "totalMergedPrs": 1,
+      "contributionYears": [
+        "2026"
+      ],
+      "yearly": {
+        "2026": {
+          "totalMergedPrs": 1,
+          "firstMergedPr": {
+            "repo": "software-agent-sdk",
+            "number": 6804,
+            "title": "fix(agent-server): ignore empty VS Code tkn on resource requests",
+            "url": "https://github.com/OpenHands/software-agent-sdk/pull/6804",
+            "mergedAt": "2026-12-11T14:43:14Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "software-agent-sdk",
+            "number": 6804,
+            "title": "fix(agent-server): ignore empty VS Code tkn on resource requests",
+            "url": "https://github.com/OpenHands/software-agent-sdk/pull/6804",
+            "mergedAt": "2026-12-11T14:43:14Z"
+          }
+        }
+      }
+    },
+    {
+      "githubUserId": "290594480",
+      "login": "zsicheng0214",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/290594480?u=cf1a8afb12a154f2451f97f6c4512a868331eda2&v=4",
+      "profileUrl": "https://github.com/zsicheng0214",
+      "firstMergedPr": {
+        "repo": "software-agent-sdk",
+        "number": 7001,
+        "title": "fix(tools/task): fail closed on sub-agent WAITING_FOR_CONFIRMATION without handler and inherit security_analyzer",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7001",
+        "mergedAt": "2026-12-11T14:09:44Z"
+      },
+      "mostRecentMergedPr": {
+        "repo": "software-agent-sdk",
+        "number": 7001,
+        "title": "fix(tools/task): fail closed on sub-agent WAITING_FOR_CONFIRMATION without handler and inherit security_analyzer",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7001",
+        "mergedAt": "2026-12-11T14:09:44Z"
+      },
+      "totalMergedPrs": 1,
+      "contributionYears": [
+        "2026"
+      ],
+      "yearly": {
+        "2026": {
+          "totalMergedPrs": 1,
+          "firstMergedPr": {
+            "repo": "software-agent-sdk",
+            "number": 7001,
+            "title": "fix(tools/task): fail closed on sub-agent WAITING_FOR_CONFIRMATION without handler and inherit security_analyzer",
+            "url": "https://github.com/OpenHands/software-agent-sdk/pull/7001",
+            "mergedAt": "2026-12-11T14:09:44Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "software-agent-sdk",
+            "number": 7001,
+            "title": "fix(tools/task): fail closed on sub-agent WAITING_FOR_CONFIRMATION without handler and inherit security_analyzer",
+            "url": "https://github.com/OpenHands/software-agent-sdk/pull/7001",
+            "mergedAt": "2026-12-11T14:09:44Z"
+          }
+        }
+      }
+    },
+    {
+      "githubUserId": "180249289",
+      "login": "wycocoyu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/180249289?u=e1aacbbfc393927b26e844889f6216ab9b88caf8&v=4",
+      "profileUrl": "https://github.com/wycocoyu",
+      "firstMergedPr": {
+        "repo": "OpenHands",
+        "number": 20431,
+        "title": "fix(desktop): validate config/defaults.json and decouple port hint from config errors",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20431",
+        "mergedAt": "2026-12-11T12:14:11Z"
+      },
+      "mostRecentMergedPr": {
+        "repo": "OpenHands",
+        "number": 20431,
+        "title": "fix(desktop): validate config/defaults.json and decouple port hint from config errors",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20431",
+        "mergedAt": "2026-12-11T12:14:11Z"
+      },
+      "totalMergedPrs": 1,
+      "contributionYears": [
+        "2026"
+      ],
+      "yearly": {
+        "2026": {
+          "totalMergedPrs": 1,
+          "firstMergedPr": {
+            "repo": "OpenHands",
+            "number": 20431,
+            "title": "fix(desktop): validate config/defaults.json and decouple port hint from config errors",
+            "url": "https://github.com/OpenHands/OpenHands/pull/20431",
+            "mergedAt": "2026-12-11T12:14:11Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "OpenHands",
+            "number": 20431,
+            "title": "fix(desktop): validate config/defaults.json and decouple port hint from config errors",
+            "url": "https://github.com/OpenHands/OpenHands/pull/20431",
+            "mergedAt": "2026-12-11T12:14:11Z"
           }
         }
       }
@@ -1311,49 +1483,6 @@
             "title": "chore(deps): enforce seven-day third-party release-age policy",
             "url": "https://github.com/OpenHands/automation/pull/631",
             "mergedAt": "2026-12-06T07:27:20Z"
-          }
-        }
-      }
-    },
-    {
-      "githubUserId": "360430079",
-      "login": "reedhopkins-openhands",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/360430079?v=4",
-      "profileUrl": "https://github.com/reedhopkins-openhands",
-      "firstMergedPr": {
-        "repo": "docs",
-        "number": 1232,
-        "title": "docs(enterprise): add Sandbox Specs guide, update related docs",
-        "url": "https://github.com/OpenHands/docs/pull/1232",
-        "mergedAt": "2026-12-05T02:47:08Z"
-      },
-      "mostRecentMergedPr": {
-        "repo": "docs",
-        "number": 1233,
-        "title": "docs(enterprise): add Sandbox Spec selection to Agent Profiles guide",
-        "url": "https://github.com/OpenHands/docs/pull/1233",
-        "mergedAt": "2026-12-05T02:49:45Z"
-      },
-      "totalMergedPrs": 3,
-      "contributionYears": [
-        "2026"
-      ],
-      "yearly": {
-        "2026": {
-          "totalMergedPrs": 3,
-          "firstMergedPr": {
-            "repo": "docs",
-            "number": 1232,
-            "title": "docs(enterprise): add Sandbox Specs guide, update related docs",
-            "url": "https://github.com/OpenHands/docs/pull/1232",
-            "mergedAt": "2026-12-05T02:47:08Z"
-          },
-          "mostRecentMergedPr": {
-            "repo": "docs",
-            "number": 1233,
-            "title": "docs(enterprise): add Sandbox Spec selection to Agent Profiles guide",
-            "url": "https://github.com/OpenHands/docs/pull/1233",
-            "mergedAt": "2026-12-05T02:49:45Z"
           }
         }
       }
