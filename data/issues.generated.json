@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T04:30:37.474Z",
-  "windowStart": "2025-12-20T04:04:52.286Z",
-  "windowEnd": "2026-12-20T04:04:52.286Z",
+  "generatedAt": "2026-12-21T04:28:57.622Z",
+  "windowStart": "2025-12-21T04:04:54.345Z",
+  "windowEnd": "2026-12-21T04:04:54.345Z",
   "organization": "OpenHands",
   "repoCount": 63,
   "scannedRepoCount": 63,
-  "totalIssuesOpened": 2719,
+  "totalIssuesOpened": 2725,
   "totalIssueComments": 4186,
   "skippedRepos": [],
   "repos": [
@@ -41,8 +41,8 @@
       "repo": "automation",
       "isArchived": false,
       "isFork": false,
-      "issuesOpenedCount": 46,
-      "issueCommentsCount": 40
+      "issuesOpenedCount": 48,
+      "issueCommentsCount": 41
     },
     {
       "repo": "benchmarks",
@@ -244,8 +244,8 @@
       "repo": "OpenHands",
       "isArchived": false,
       "isFork": false,
-      "issuesOpenedCount": 1409,
-      "issueCommentsCount": 2197
+      "issuesOpenedCount": 1410,
+      "issueCommentsCount": 2195
     },
     {
       "repo": "openhands-aci",
@@ -391,8 +391,8 @@
       "repo": "software-agent-sdk",
       "isArchived": false,
       "isFork": false,
-      "issuesOpenedCount": 955,
-      "issueCommentsCount": 1444
+      "issuesOpenedCount": 958,
+      "issueCommentsCount": 1445
     },
     {
       "repo": "terraform-gcp-datadog-integration",
@@ -452,6 +452,192 @@
     }
   ],
   "recentActivities": [
+    {
+      "type": "issueComment",
+      "githubUserId": "5679032",
+      "login": "petrkotek",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5679032?v=4",
+      "profileUrl": "https://github.com/petrkotek",
+      "createdAt": "2026-12-21T02:43:51Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7466,
+        "title": "[Bug]: RouterLLM secrets stay encrypted after Agent.model_validate because the model_validator drops the decryption context",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7466",
+        "createdAt": "2026-12-10T17:26:31Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7466#issuecomment-7899869938"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "2719310",
+      "login": "Sarke",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2719310?v=4",
+      "profileUrl": "https://github.com/Sarke",
+      "createdAt": "2026-12-21T02:19:10Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20947,
+        "title": "Local Agent Canvas: automation backend falls back to mismatched PyPI version and crashes on DB migration, tearing down whole stack",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20947",
+        "createdAt": "2026-12-20T01:35:07Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20947#issuecomment-7899470021"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "237373258",
+      "login": "qinchen1314",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/237373258?v=4",
+      "profileUrl": "https://github.com/qinchen1314",
+      "createdAt": "2026-12-21T01:57:53Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20947,
+        "title": "Local Agent Canvas: automation backend falls back to mismatched PyPI version and crashes on DB migration, tearing down whole stack",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20947",
+        "createdAt": "2026-12-20T01:35:07Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20947#issuecomment-7899119891"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "1856043",
+      "login": "anotherhale",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1856043?v=4",
+      "profileUrl": "https://github.com/anotherhale",
+      "createdAt": "2026-12-20T23:23:09Z",
+      "issue": {
+        "repo": "automation",
+        "number": 949,
+        "title": "[Bug] Native Windows automation lifecycle hooks fail with invalid filename syntax — Agent Canvas 1.57.0",
+        "url": "https://github.com/OpenHands/automation/issues/949",
+        "createdAt": "2026-12-20T22:23:15Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/automation/issues/949#issuecomment-7896623498"
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "1856043",
+      "login": "anotherhale",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1856043?v=4",
+      "profileUrl": "https://github.com/anotherhale",
+      "createdAt": "2026-12-20T22:23:15Z",
+      "issue": {
+        "repo": "automation",
+        "number": 949,
+        "title": "[Bug] Native Windows automation lifecycle hooks fail with invalid filename syntax — Agent Canvas 1.57.0",
+        "url": "https://github.com/OpenHands/automation/issues/949",
+        "createdAt": "2026-12-20T22:23:15Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "294690",
+      "login": "balboah",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/294690?v=4",
+      "profileUrl": "https://github.com/balboah",
+      "createdAt": "2026-12-20T22:22:13Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7676,
+        "title": "[Bug]: An LLM `timeout` of 0 cancels every call instead of disabling the timeout",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7676",
+        "createdAt": "2026-12-20T22:22:13Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "34254419",
+      "login": "fil-cry",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34254419?v=4",
+      "profileUrl": "https://github.com/fil-cry",
+      "createdAt": "2026-12-20T19:54:23Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7675,
+        "title": "Encrypted API keys are not decrypted when deserializing persisted conversations with RouterLLM",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7675",
+        "createdAt": "2026-12-20T19:54:23Z"
+      }
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "155060602",
+      "login": "Karpadoor",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/155060602?v=4",
+      "profileUrl": "https://github.com/Karpadoor",
+      "createdAt": "2026-12-20T16:18:14Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 16356,
+        "title": "Conversation LLM config is frozen at creation time — resuming after API key rotation fails permanently with LLMAuthenticationError",
+        "url": "https://github.com/OpenHands/OpenHands/issues/16356",
+        "createdAt": "2026-08-06T10:06:03Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/16356#issuecomment-7890142056"
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "13899502",
+      "login": "tourze",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13899502?v=4",
+      "profileUrl": "https://github.com/tourze",
+      "createdAt": "2026-12-20T15:45:54Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20950,
+        "title": "[Bug]: Images returned by ACP tools are not rendered in Agent Canvas conversations",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20950",
+        "createdAt": "2026-12-20T15:45:54Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "294690",
+      "login": "balboah",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/294690?v=4",
+      "profileUrl": "https://github.com/balboah",
+      "createdAt": "2026-12-20T10:11:50Z",
+      "issue": {
+        "repo": "automation",
+        "number": 948,
+        "title": "Keep the runner's files out of the agent's workspace",
+        "url": "https://github.com/OpenHands/automation/issues/948",
+        "createdAt": "2026-12-20T10:11:50Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "64528302",
+      "login": "xuexiaowengh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/64528302?v=4",
+      "profileUrl": "https://github.com/xuexiaowengh",
+      "createdAt": "2026-12-20T08:29:12Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7671,
+        "title": "[Bug]: RemoteEventsList.reconcile() can revert a completed ACP tool call to in_progress",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7671",
+        "createdAt": "2026-12-20T08:29:12Z"
+      }
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
+      "profileUrl": "https://github.com/enyst",
+      "createdAt": "2026-12-20T08:29:11Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7663,
+        "title": "[Bug]: Projects coordinator starts host-local when OH_CONVERSATION_RUNTIME=docker",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7663",
+        "createdAt": "2026-12-19T15:31:30Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7663#issuecomment-7883382802"
+    },
     {
       "type": "issueOpened",
       "githubUserId": "52013198",
@@ -1185,209 +1371,286 @@
         "url": "https://github.com/OpenHands/docs/issues/1324",
         "createdAt": "2026-12-18T05:05:10Z"
       }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "2719310",
-      "login": "Sarke",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2719310?v=4",
-      "profileUrl": "https://github.com/Sarke",
-      "createdAt": "2026-12-18T02:35:05Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 19713,
-        "title": "[Bug]: Embedded VS Code broken settings / syntax highlighting, from 1.38 through 1.47",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19713",
-        "createdAt": "2026-11-13T08:14:30Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19713#issuecomment-7828214194"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "64038390",
-      "login": "raster0x2a",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/64038390?v=4",
-      "profileUrl": "https://github.com/raster0x2a",
-      "createdAt": "2026-12-18T01:40:39Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20863,
-        "title": "Security: Request to confirm receipt of private vulnerability report GHSA-vgr7-2fgm-6p78",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20863",
-        "createdAt": "2026-12-18T01:40:39Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "41357160",
-      "login": "kimnamu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/41357160?v=4",
-      "profileUrl": "https://github.com/kimnamu",
-      "createdAt": "2026-12-17T23:55:07Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 7480,
-        "title": "[Bug]: \"Prompt too long\" errors from several providers are not recognised, so the conversation gets stuck instead of condensing",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7480",
-        "createdAt": "2026-12-11T11:23:53Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7480#issuecomment-7825086066"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "67241868",
-      "login": "a97madison",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/67241868?v=4",
-      "profileUrl": "https://github.com/a97madison",
-      "createdAt": "2026-12-17T22:34:40Z",
-      "issue": {
-        "repo": "benchmarks",
-        "number": 795,
-        "title": "hybridgym_funcgen: a function that only calls itself is marked resolved",
-        "url": "https://github.com/OpenHands/benchmarks/issues/795",
-        "createdAt": "2026-12-17T22:34:40Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "185569",
-      "login": "cbrady321",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/185569?v=4",
-      "profileUrl": "https://github.com/cbrady321",
-      "createdAt": "2026-12-17T22:00:14Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 6120,
-        "title": "[Bug]: PreToolUse hooks fail open: a permissionDecision: \"deny\" is ignored, and a crashed or timed-out policy hook lets the tool run",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/6120",
-        "createdAt": "2026-10-21T06:06:15Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/6120#issuecomment-7822498716"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "45391127",
-      "login": "four1er",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/45391127?v=4",
-      "profileUrl": "https://github.com/four1er",
-      "createdAt": "2026-12-17T21:06:48Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20851,
-        "title": "[Bug]: Max Iterations is marked Optional but clearing it fails to save",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20851",
-        "createdAt": "2026-12-17T18:39:10Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20851#issuecomment-7820968618"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "171922530",
-      "login": "harsha-7179",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/171922530?v=4",
-      "profileUrl": "https://github.com/harsha-7179",
-      "createdAt": "2026-12-17T20:31:06Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20851,
-        "title": "[Bug]: Max Iterations is marked Optional but clearing it fails to save",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20851",
-        "createdAt": "2026-12-17T18:39:10Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20851#issuecomment-7819986746"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "1503614",
-      "login": "arnavsharma93",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1503614?v=4",
-      "profileUrl": "https://github.com/arnavsharma93",
-      "createdAt": "2026-12-17T18:39:10Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20851,
-        "title": "[Bug]: Max Iterations is marked Optional but clearing it fails to save",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20851",
-        "createdAt": "2026-12-17T18:39:10Z"
-      }
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
-      "profileUrl": "https://github.com/enyst",
-      "createdAt": "2026-12-17T15:11:38Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20845,
-        "title": "[Feature]: Name the corrective-nudge icon fixed offset",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20845",
-        "createdAt": "2026-12-17T15:11:38Z"
-      }
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
-      "profileUrl": "https://github.com/enyst",
-      "createdAt": "2026-12-17T15:11:35Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20844,
-        "title": "[Feature]: Retire the unreachable legacy exit warning modal",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20844",
-        "createdAt": "2026-12-17T15:11:35Z"
-      }
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
-      "profileUrl": "https://github.com/enyst",
-      "createdAt": "2026-12-17T15:11:32Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20843,
-        "title": "[Feature]: Finish the budget progress inline-style migration",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20843",
-        "createdAt": "2026-12-17T15:11:32Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "38397408",
-      "login": "chrishimm",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38397408?v=4",
-      "profileUrl": "https://github.com/chrishimm",
-      "createdAt": "2026-12-17T12:37:37Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20621,
-        "title": "Agent Canvas 1.53: Settings > Secrets page exists but is missing from the settings navigation (local backend)",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20621",
-        "createdAt": "2026-12-11T22:35:38Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20621#issuecomment-7806163338"
     }
   ],
   "yearlyTotals": {
     "2025": {
       "issuesOpened": 22,
-      "issueComments": 107,
+      "issueComments": 101,
       "uniqueIssueOpeners": 13,
-      "uniqueCommenters": 36
+      "uniqueCommenters": 35
     },
     "2026": {
-      "issuesOpened": 2697,
-      "issueComments": 4079,
-      "uniqueIssueOpeners": 891,
-      "uniqueCommenters": 1057
+      "issuesOpened": 2703,
+      "issueComments": 4085,
+      "uniqueIssueOpeners": 894,
+      "uniqueCommenters": 1060
     }
   },
   "users": [
+    {
+      "githubUserId": "5679032",
+      "login": "petrkotek",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5679032?v=4",
+      "profileUrl": "https://github.com/petrkotek",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 1,
+      "firstActivityAt": "2026-12-21T02:43:51Z",
+      "mostRecentActivityAt": "2026-12-21T02:43:51Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "software-agent-sdk",
+        "number": 7466,
+        "title": "[Bug]: RouterLLM secrets stay encrypted after Agent.model_validate because the model_validator drops the decryption context",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7466",
+        "createdAt": "2026-12-21T02:43:51Z",
+        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7466#issuecomment-7899869938"
+      }
+    },
+    {
+      "githubUserId": "2719310",
+      "login": "Sarke",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2719310?v=4",
+      "profileUrl": "https://github.com/Sarke",
+      "issuesOpenedCount": 9,
+      "issueCommentsCount": 17,
+      "firstActivityAt": "2026-10-26T05:00:48Z",
+      "mostRecentActivityAt": "2026-12-21T02:19:10Z",
+      "firstIssue": {
+        "repo": "OpenHands",
+        "number": 18960,
+        "title": "[Bug]: Workspace doesn't persist on Docker container restart",
+        "url": "https://github.com/OpenHands/OpenHands/issues/18960",
+        "createdAt": "2026-10-26T05:00:48Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 19841,
+        "title": "[Bug]: Delegated child conversations are lost while the tab is closed, then start late and duplicate the parent's work",
+        "url": "https://github.com/OpenHands/OpenHands/issues/19841",
+        "createdAt": "2026-11-18T09:58:03Z"
+      },
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 20947,
+        "title": "Local Agent Canvas: automation backend falls back to mismatched PyPI version and crashes on DB migration, tearing down whole stack",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20947",
+        "createdAt": "2026-12-21T02:19:10Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20947#issuecomment-7899470021"
+      }
+    },
+    {
+      "githubUserId": "237373258",
+      "login": "qinchen1314",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/237373258?v=4",
+      "profileUrl": "https://github.com/qinchen1314",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 1,
+      "firstActivityAt": "2026-12-21T01:57:53Z",
+      "mostRecentActivityAt": "2026-12-21T01:57:53Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 20947,
+        "title": "Local Agent Canvas: automation backend falls back to mismatched PyPI version and crashes on DB migration, tearing down whole stack",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20947",
+        "createdAt": "2026-12-21T01:57:53Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20947#issuecomment-7899119891"
+      }
+    },
+    {
+      "githubUserId": "1856043",
+      "login": "anotherhale",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1856043?v=4",
+      "profileUrl": "https://github.com/anotherhale",
+      "issuesOpenedCount": 3,
+      "issueCommentsCount": 3,
+      "firstActivityAt": "2026-11-18T21:56:51Z",
+      "mostRecentActivityAt": "2026-12-20T23:23:09Z",
+      "firstIssue": {
+        "repo": "OpenHands",
+        "number": 19859,
+        "title": "[Feature]: Name conversations after the backlog work item they were launched from",
+        "url": "https://github.com/OpenHands/OpenHands/issues/19859",
+        "createdAt": "2026-11-18T21:56:51Z"
+      },
+      "mostRecentIssue": {
+        "repo": "automation",
+        "number": 949,
+        "title": "[Bug] Native Windows automation lifecycle hooks fail with invalid filename syntax — Agent Canvas 1.57.0",
+        "url": "https://github.com/OpenHands/automation/issues/949",
+        "createdAt": "2026-12-20T22:23:15Z"
+      },
+      "mostRecentComment": {
+        "repo": "automation",
+        "number": 949,
+        "title": "[Bug] Native Windows automation lifecycle hooks fail with invalid filename syntax — Agent Canvas 1.57.0",
+        "url": "https://github.com/OpenHands/automation/issues/949",
+        "createdAt": "2026-12-20T23:23:09Z",
+        "commentUrl": "https://github.com/OpenHands/automation/issues/949#issuecomment-7896623498"
+      }
+    },
+    {
+      "githubUserId": "294690",
+      "login": "balboah",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/294690?v=4",
+      "profileUrl": "https://github.com/balboah",
+      "issuesOpenedCount": 4,
+      "issueCommentsCount": 2,
+      "firstActivityAt": "2026-12-19T15:31:30Z",
+      "mostRecentActivityAt": "2026-12-20T22:22:13Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7663,
+        "title": "[Bug]: Projects coordinator starts host-local when OH_CONVERSATION_RUNTIME=docker",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7663",
+        "createdAt": "2026-12-19T15:31:30Z"
+      },
+      "mostRecentIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7676,
+        "title": "[Bug]: An LLM `timeout` of 0 cancels every call instead of disabling the timeout",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7676",
+        "createdAt": "2026-12-20T22:22:13Z"
+      },
+      "mostRecentComment": {
+        "repo": "software-agent-sdk",
+        "number": 7663,
+        "title": "[Bug]: Projects coordinator starts host-local when OH_CONVERSATION_RUNTIME=docker",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7663",
+        "createdAt": "2026-12-19T22:24:38Z",
+        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7663#issuecomment-7875800157"
+      }
+    },
+    {
+      "githubUserId": "34254419",
+      "login": "fil-cry",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34254419?v=4",
+      "profileUrl": "https://github.com/fil-cry",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-20T19:54:23Z",
+      "mostRecentActivityAt": "2026-12-20T19:54:23Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7675,
+        "title": "Encrypted API keys are not decrypted when deserializing persisted conversations with RouterLLM",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7675",
+        "createdAt": "2026-12-20T19:54:23Z"
+      },
+      "mostRecentIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7675,
+        "title": "Encrypted API keys are not decrypted when deserializing persisted conversations with RouterLLM",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7675",
+        "createdAt": "2026-12-20T19:54:23Z"
+      },
+      "mostRecentComment": null
+    },
+    {
+      "githubUserId": "155060602",
+      "login": "Karpadoor",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/155060602?v=4",
+      "profileUrl": "https://github.com/Karpadoor",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 1,
+      "firstActivityAt": "2026-12-20T16:18:14Z",
+      "mostRecentActivityAt": "2026-12-20T16:18:14Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 16356,
+        "title": "Conversation LLM config is frozen at creation time — resuming after API key rotation fails permanently with LLMAuthenticationError",
+        "url": "https://github.com/OpenHands/OpenHands/issues/16356",
+        "createdAt": "2026-12-20T16:18:14Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/16356#issuecomment-7890142056"
+      }
+    },
+    {
+      "githubUserId": "13899502",
+      "login": "tourze",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13899502?v=4",
+      "profileUrl": "https://github.com/tourze",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-20T15:45:54Z",
+      "mostRecentActivityAt": "2026-12-20T15:45:54Z",
+      "firstIssue": {
+        "repo": "OpenHands",
+        "number": 20950,
+        "title": "[Bug]: Images returned by ACP tools are not rendered in Agent Canvas conversations",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20950",
+        "createdAt": "2026-12-20T15:45:54Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 20950,
+        "title": "[Bug]: Images returned by ACP tools are not rendered in Agent Canvas conversations",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20950",
+        "createdAt": "2026-12-20T15:45:54Z"
+      },
+      "mostRecentComment": null
+    },
+    {
+      "githubUserId": "64528302",
+      "login": "xuexiaowengh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/64528302?v=4",
+      "profileUrl": "https://github.com/xuexiaowengh",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-20T08:29:12Z",
+      "mostRecentActivityAt": "2026-12-20T08:29:12Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7671,
+        "title": "[Bug]: RemoteEventsList.reconcile() can revert a completed ACP tool call to in_progress",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7671",
+        "createdAt": "2026-12-20T08:29:12Z"
+      },
+      "mostRecentIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7671,
+        "title": "[Bug]: RemoteEventsList.reconcile() can revert a completed ACP tool call to in_progress",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7671",
+        "createdAt": "2026-12-20T08:29:12Z"
+      },
+      "mostRecentComment": null
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
+      "profileUrl": "https://github.com/enyst",
+      "issuesOpenedCount": 949,
+      "issueCommentsCount": 1154,
+      "firstActivityAt": "2025-12-21T04:44:14Z",
+      "mostRecentActivityAt": "2026-12-20T08:29:11Z",
+      "firstIssue": {
+        "repo": "OpenHands-CLI",
+        "number": 255,
+        "title": "Tell the agent what OS it's on",
+        "url": "https://github.com/OpenHands/OpenHands-CLI/issues/255",
+        "createdAt": "2025-12-22T00:56:21Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 20926,
+        "title": "[Bug]: Chat message hover actions are cut off below 768 px (Copy to clipboard half hidden)",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20926",
+        "createdAt": "2026-12-19T09:47:24Z"
+      },
+      "mostRecentComment": {
+        "repo": "software-agent-sdk",
+        "number": 7663,
+        "title": "[Bug]: Projects coordinator starts host-local when OH_CONVERSATION_RUNTIME=docker",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7663",
+        "createdAt": "2026-12-20T08:29:11Z",
+        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7663#issuecomment-7883382802"
+      }
+    },
     {
       "githubUserId": "52013198",
       "login": "jethlo",
@@ -1560,38 +1823,6 @@
       "mostRecentComment": null
     },
     {
-      "githubUserId": "294690",
-      "login": "balboah",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/294690?v=4",
-      "profileUrl": "https://github.com/balboah",
-      "issuesOpenedCount": 2,
-      "issueCommentsCount": 2,
-      "firstActivityAt": "2026-12-19T15:31:30Z",
-      "mostRecentActivityAt": "2026-12-19T22:24:38Z",
-      "firstIssue": {
-        "repo": "software-agent-sdk",
-        "number": 7663,
-        "title": "[Bug]: Projects coordinator starts host-local when OH_CONVERSATION_RUNTIME=docker",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7663",
-        "createdAt": "2026-12-19T15:31:30Z"
-      },
-      "mostRecentIssue": {
-        "repo": "automation",
-        "number": 942,
-        "title": "[Bug]: Docker runtime: run venv points at a host-only interpreter",
-        "url": "https://github.com/OpenHands/automation/issues/942",
-        "createdAt": "2026-12-19T22:05:47Z"
-      },
-      "mostRecentComment": {
-        "repo": "software-agent-sdk",
-        "number": 7663,
-        "title": "[Bug]: Projects coordinator starts host-local when OH_CONVERSATION_RUNTIME=docker",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7663",
-        "createdAt": "2026-12-19T22:24:38Z",
-        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7663#issuecomment-7875800157"
-      }
-    },
-    {
       "githubUserId": "18436020",
       "login": "samalpartha",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18436020?v=4",
@@ -1725,38 +1956,6 @@
         "createdAt": "2026-12-19T12:14:47Z"
       },
       "mostRecentComment": null
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
-      "profileUrl": "https://github.com/enyst",
-      "issuesOpenedCount": 949,
-      "issueCommentsCount": 1153,
-      "firstActivityAt": "2025-12-21T04:44:14Z",
-      "mostRecentActivityAt": "2026-12-19T09:47:24Z",
-      "firstIssue": {
-        "repo": "OpenHands-CLI",
-        "number": 255,
-        "title": "Tell the agent what OS it's on",
-        "url": "https://github.com/OpenHands/OpenHands-CLI/issues/255",
-        "createdAt": "2025-12-22T00:56:21Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands",
-        "number": 20926,
-        "title": "[Bug]: Chat message hover actions are cut off below 768 px (Copy to clipboard half hidden)",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20926",
-        "createdAt": "2026-12-19T09:47:24Z"
-      },
-      "mostRecentComment": {
-        "repo": "OpenHands",
-        "number": 20357,
-        "title": "Local Codex ACP authentication error loses its Update credentials action",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20357",
-        "createdAt": "2026-12-18T09:34:49Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20357#issuecomment-7836422901"
-      }
     },
     {
       "githubUserId": "219110351",
@@ -1937,38 +2136,6 @@
         "createdAt": "2026-12-18T05:05:10Z"
       },
       "mostRecentComment": null
-    },
-    {
-      "githubUserId": "2719310",
-      "login": "Sarke",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2719310?v=4",
-      "profileUrl": "https://github.com/Sarke",
-      "issuesOpenedCount": 9,
-      "issueCommentsCount": 16,
-      "firstActivityAt": "2026-10-26T05:00:48Z",
-      "mostRecentActivityAt": "2026-12-18T02:35:05Z",
-      "firstIssue": {
-        "repo": "OpenHands",
-        "number": 18960,
-        "title": "[Bug]: Workspace doesn't persist on Docker container restart",
-        "url": "https://github.com/OpenHands/OpenHands/issues/18960",
-        "createdAt": "2026-10-26T05:00:48Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands",
-        "number": 19841,
-        "title": "[Bug]: Delegated child conversations are lost while the tab is closed, then start late and duplicate the parent's work",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19841",
-        "createdAt": "2026-11-18T09:58:03Z"
-      },
-      "mostRecentComment": {
-        "repo": "OpenHands",
-        "number": 19713,
-        "title": "[Bug]: Embedded VS Code broken settings / syntax highlighting, from 1.38 through 1.47",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19713",
-        "createdAt": "2026-12-18T02:35:05Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19713#issuecomment-7828214194"
-      }
     },
     {
       "githubUserId": "64038390",
@@ -2284,38 +2451,6 @@
         "url": "https://github.com/OpenHands/OpenHands/issues/14040",
         "createdAt": "2026-12-16T20:54:17Z",
         "commentUrl": "https://github.com/OpenHands/OpenHands/issues/14040#issuecomment-7785472205"
-      }
-    },
-    {
-      "githubUserId": "1856043",
-      "login": "anotherhale",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1856043?v=4",
-      "profileUrl": "https://github.com/anotherhale",
-      "issuesOpenedCount": 2,
-      "issueCommentsCount": 2,
-      "firstActivityAt": "2026-11-18T21:56:51Z",
-      "mostRecentActivityAt": "2026-12-16T19:10:05Z",
-      "firstIssue": {
-        "repo": "OpenHands",
-        "number": 19859,
-        "title": "[Feature]: Name conversations after the backlog work item they were launched from",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19859",
-        "createdAt": "2026-11-18T21:56:51Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands",
-        "number": 20800,
-        "title": "[Bug]: Agent Canvas 1.54.0 Docker image fails non-root startup on Rocky Linux 9.9 with SELinux enforcing",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20800",
-        "createdAt": "2026-12-16T19:10:05Z"
-      },
-      "mostRecentComment": {
-        "repo": "OpenHands",
-        "number": 19859,
-        "title": "[Feature]: Name conversations after the backlog work item they were launched from",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19859",
-        "createdAt": "2026-11-19T01:16:54Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19859#issuecomment-6996654756"
       }
     },
     {
@@ -33636,8 +33771,8 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/182316592?v=4",
       "profileUrl": "https://github.com/nehaaprasad",
       "issuesOpenedCount": 0,
-      "issueCommentsCount": 25,
-      "firstActivityAt": "2025-12-20T09:59:23Z",
+      "issueCommentsCount": 24,
+      "firstActivityAt": "2026-01-02T02:22:34Z",
       "mostRecentActivityAt": "2026-04-10T03:10:54Z",
       "firstIssue": null,
       "mostRecentIssue": null,
@@ -37621,9 +37756,9 @@
     },
     {
       "githubUserId": "59460476",
-      "login": "timon0305",
+      "login": "sub-fuzemobi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/59460476?v=4",
-      "profileUrl": "https://github.com/timon0305",
+      "profileUrl": "https://github.com/sub-fuzemobi",
       "issuesOpenedCount": 3,
       "issueCommentsCount": 1,
       "firstActivityAt": "2026-01-21T16:28:33Z",
@@ -38695,8 +38830,8 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/40306096?v=4",
       "profileUrl": "https://github.com/BalasubramanyamEvani",
       "issuesOpenedCount": 0,
-      "issueCommentsCount": 5,
-      "firstActivityAt": "2025-12-20T09:47:21Z",
+      "issueCommentsCount": 4,
+      "firstActivityAt": "2025-12-21T10:02:59Z",
       "mostRecentActivityAt": "2026-01-19T01:57:37Z",
       "firstIssue": null,
       "mostRecentIssue": null,
@@ -40123,8 +40258,8 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/2631799?v=4",
       "profileUrl": "https://github.com/GuyPaddock",
       "issuesOpenedCount": 1,
-      "issueCommentsCount": 8,
-      "firstActivityAt": "2025-12-21T02:08:45Z",
+      "issueCommentsCount": 4,
+      "firstActivityAt": "2025-12-22T01:34:24Z",
       "mostRecentActivityAt": "2025-12-23T06:42:04Z",
       "firstIssue": {
         "repo": "software-agent-sdk",
