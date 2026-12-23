@@ -1,11 +1,76 @@
 {
-  "generatedAt": "2026-12-22T04:03:12.751Z",
+  "generatedAt": "2026-12-23T04:03:21.387Z",
   "organization": "OpenHands",
   "repoCount": 63,
   "scannedRepoCount": 63,
-  "totalMergedPrs": 3838,
+  "totalMergedPrs": 3843,
   "skippedRepos": [],
   "recentMergedPrs": [
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7694,
+        "title": "fix(sdk): keep a tool batch's results together when a user message lands inside it",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7694",
+        "mergedAt": "2026-12-23T00:28:37Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7682,
+        "title": "docs(verify): map maintenance 2026-12-21",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7682",
+        "mergedAt": "2026-12-22T14:18:16Z"
+      }
+    },
+    {
+      "githubUserId": "212128834",
+      "login": "onatozmenn",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/212128834?u=1050266d9d7f1866fd489bb6a5d9d5a431ed0928&v=4",
+      "profileUrl": "https://github.com/onatozmenn",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 4334,
+        "title": "fix(acp): abort the turn immediately when close() lands mid-prompt",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/4334",
+        "mergedAt": "2026-12-22T13:25:55Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7700,
+        "title": "fix(sdk): send a resumed tool call with its result after navigating back",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7700",
+        "mergedAt": "2026-12-22T08:25:01Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7712,
+        "title": "Keep the /goal status on the conversation state instead of searching the event log",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7712",
+        "mergedAt": "2026-12-22T08:24:07Z"
+      }
+    },
     {
       "githubUserId": "360430079",
       "login": "reedhopkins-openhands",
@@ -720,74 +785,131 @@
         "url": "https://github.com/OpenHands/OpenHands/pull/20749",
         "mergedAt": "2026-12-15T16:25:38Z"
       }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "automation",
-        "number": 852,
-        "title": "fix: hide a private automation's outcome values from factory reads",
-        "url": "https://github.com/OpenHands/automation/pull/852",
-        "mergedAt": "2026-12-15T15:48:51Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7584,
-        "title": "docs(verify): map maintenance 2026-12-15",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7584",
-        "mergedAt": "2026-12-15T10:35:45Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20695,
-        "title": "ci: run PR Description Check and Verify skill isolation on pull_request",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20695",
-        "mergedAt": "2026-12-14T23:06:33Z"
-      }
-    },
-    {
-      "githubUserId": "294240611",
-      "login": "dylan-openhands",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/294240611?u=91855578897f10370e0aa9613111450dd66daeaf&v=4",
-      "profileUrl": "https://github.com/dylan-openhands",
-      "pullRequest": {
-        "repo": "docs",
-        "number": 1268,
-        "title": "docs(enterprise): add Release Channels and LTS page",
-        "url": "https://github.com/OpenHands/docs/pull/1268",
-        "mergedAt": "2026-12-14T22:17:18Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20683,
-        "title": "feat(settings): turning on Projects turns on its related experimental features",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20683",
-        "mergedAt": "2026-12-14T20:08:52Z"
-      }
     }
   ],
   "contributors": [
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "firstMergedPr": {
+        "repo": "OpenHands",
+        "number": 232,
+        "title": "Make lint happy",
+        "url": "https://github.com/OpenHands/OpenHands/pull/232",
+        "mergedAt": "2024-03-27T03:03:23Z"
+      },
+      "mostRecentMergedPr": {
+        "repo": "software-agent-sdk",
+        "number": 7694,
+        "title": "fix(sdk): keep a tool batch's results together when a user message lands inside it",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7694",
+        "mergedAt": "2026-12-23T00:28:37Z"
+      },
+      "totalMergedPrs": 1484,
+      "contributionYears": [
+        "2026",
+        "2025",
+        "2024"
+      ],
+      "yearly": {
+        "2024": {
+          "totalMergedPrs": 152,
+          "firstMergedPr": {
+            "repo": "OpenHands",
+            "number": 232,
+            "title": "Make lint happy",
+            "url": "https://github.com/OpenHands/OpenHands/pull/232",
+            "mergedAt": "2024-03-27T03:03:23Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "OpenHands",
+            "number": 5948,
+            "title": "Load the event stream fix after it's no longer a dataclass",
+            "url": "https://github.com/OpenHands/OpenHands/pull/5948",
+            "mergedAt": "2024-12-31T22:03:57Z"
+          }
+        },
+        "2025": {
+          "totalMergedPrs": 286,
+          "firstMergedPr": {
+            "repo": "OpenHands",
+            "number": 5992,
+            "title": "Enable/disable function calling by user configuration",
+            "url": "https://github.com/OpenHands/OpenHands/pull/5992",
+            "mergedAt": "2025-01-03T00:40:49Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "OpenHands",
+            "number": 12165,
+            "title": "chore: Mark V0 legacy files with clear headers and V1 pointers",
+            "url": "https://github.com/OpenHands/OpenHands/pull/12165",
+            "mergedAt": "2025-12-29T23:21:29Z"
+          }
+        },
+        "2026": {
+          "totalMergedPrs": 1046,
+          "firstMergedPr": {
+            "repo": "OpenHands",
+            "number": 12234,
+            "title": "Remove VSCode extension integration from OpenHands repo",
+            "url": "https://github.com/OpenHands/OpenHands/pull/12234",
+            "mergedAt": "2026-01-01T18:28:05Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "software-agent-sdk",
+            "number": 7694,
+            "title": "fix(sdk): keep a tool batch's results together when a user message lands inside it",
+            "url": "https://github.com/OpenHands/software-agent-sdk/pull/7694",
+            "mergedAt": "2026-12-23T00:28:37Z"
+          }
+        }
+      }
+    },
+    {
+      "githubUserId": "212128834",
+      "login": "onatozmenn",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/212128834?u=1050266d9d7f1866fd489bb6a5d9d5a431ed0928&v=4",
+      "profileUrl": "https://github.com/onatozmenn",
+      "firstMergedPr": {
+        "repo": "software-agent-sdk",
+        "number": 4277,
+        "title": "Import SkillInfo from the SDK instead of redefining it in skills_router",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/4277",
+        "mergedAt": "2026-07-27T17:09:29Z"
+      },
+      "mostRecentMergedPr": {
+        "repo": "software-agent-sdk",
+        "number": 4334,
+        "title": "fix(acp): abort the turn immediately when close() lands mid-prompt",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/4334",
+        "mergedAt": "2026-12-22T13:25:55Z"
+      },
+      "totalMergedPrs": 19,
+      "contributionYears": [
+        "2026"
+      ],
+      "yearly": {
+        "2026": {
+          "totalMergedPrs": 19,
+          "firstMergedPr": {
+            "repo": "software-agent-sdk",
+            "number": 4277,
+            "title": "Import SkillInfo from the SDK instead of redefining it in skills_router",
+            "url": "https://github.com/OpenHands/software-agent-sdk/pull/4277",
+            "mergedAt": "2026-07-27T17:09:29Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "software-agent-sdk",
+            "number": 4334,
+            "title": "fix(acp): abort the turn immediately when close() lands mid-prompt",
+            "url": "https://github.com/OpenHands/software-agent-sdk/pull/4334",
+            "mergedAt": "2026-12-22T13:25:55Z"
+          }
+        }
+      }
+    },
     {
       "githubUserId": "360430079",
       "login": "reedhopkins-openhands",
@@ -870,128 +992,6 @@
             "title": "fix(settings): manage provider connections from the Agent page",
             "url": "https://github.com/OpenHands/OpenHands/pull/20610",
             "mergedAt": "2026-12-21T14:35:08Z"
-          }
-        }
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "firstMergedPr": {
-        "repo": "OpenHands",
-        "number": 232,
-        "title": "Make lint happy",
-        "url": "https://github.com/OpenHands/OpenHands/pull/232",
-        "mergedAt": "2024-03-27T03:03:23Z"
-      },
-      "mostRecentMergedPr": {
-        "repo": "software-agent-sdk",
-        "number": 7672,
-        "title": "docs(verify): map maintenance 2026-12-20",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7672",
-        "mergedAt": "2026-12-20T09:29:34Z"
-      },
-      "totalMergedPrs": 1480,
-      "contributionYears": [
-        "2026",
-        "2025",
-        "2024"
-      ],
-      "yearly": {
-        "2024": {
-          "totalMergedPrs": 152,
-          "firstMergedPr": {
-            "repo": "OpenHands",
-            "number": 232,
-            "title": "Make lint happy",
-            "url": "https://github.com/OpenHands/OpenHands/pull/232",
-            "mergedAt": "2024-03-27T03:03:23Z"
-          },
-          "mostRecentMergedPr": {
-            "repo": "OpenHands",
-            "number": 5948,
-            "title": "Load the event stream fix after it's no longer a dataclass",
-            "url": "https://github.com/OpenHands/OpenHands/pull/5948",
-            "mergedAt": "2024-12-31T22:03:57Z"
-          }
-        },
-        "2025": {
-          "totalMergedPrs": 286,
-          "firstMergedPr": {
-            "repo": "OpenHands",
-            "number": 5992,
-            "title": "Enable/disable function calling by user configuration",
-            "url": "https://github.com/OpenHands/OpenHands/pull/5992",
-            "mergedAt": "2025-01-03T00:40:49Z"
-          },
-          "mostRecentMergedPr": {
-            "repo": "OpenHands",
-            "number": 12165,
-            "title": "chore: Mark V0 legacy files with clear headers and V1 pointers",
-            "url": "https://github.com/OpenHands/OpenHands/pull/12165",
-            "mergedAt": "2025-12-29T23:21:29Z"
-          }
-        },
-        "2026": {
-          "totalMergedPrs": 1042,
-          "firstMergedPr": {
-            "repo": "OpenHands",
-            "number": 12234,
-            "title": "Remove VSCode extension integration from OpenHands repo",
-            "url": "https://github.com/OpenHands/OpenHands/pull/12234",
-            "mergedAt": "2026-01-01T18:28:05Z"
-          },
-          "mostRecentMergedPr": {
-            "repo": "software-agent-sdk",
-            "number": 7672,
-            "title": "docs(verify): map maintenance 2026-12-20",
-            "url": "https://github.com/OpenHands/software-agent-sdk/pull/7672",
-            "mergedAt": "2026-12-20T09:29:34Z"
-          }
-        }
-      }
-    },
-    {
-      "githubUserId": "212128834",
-      "login": "onatozmenn",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/212128834?u=1050266d9d7f1866fd489bb6a5d9d5a431ed0928&v=4",
-      "profileUrl": "https://github.com/onatozmenn",
-      "firstMergedPr": {
-        "repo": "software-agent-sdk",
-        "number": 4277,
-        "title": "Import SkillInfo from the SDK instead of redefining it in skills_router",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/4277",
-        "mergedAt": "2026-07-27T17:09:29Z"
-      },
-      "mostRecentMergedPr": {
-        "repo": "software-agent-sdk",
-        "number": 4444,
-        "title": "fix(acp): price cache and thought tokens, and stop stacking derived cost",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/4444",
-        "mergedAt": "2026-12-17T16:30:19Z"
-      },
-      "totalMergedPrs": 18,
-      "contributionYears": [
-        "2026"
-      ],
-      "yearly": {
-        "2026": {
-          "totalMergedPrs": 18,
-          "firstMergedPr": {
-            "repo": "software-agent-sdk",
-            "number": 4277,
-            "title": "Import SkillInfo from the SDK instead of redefining it in skills_router",
-            "url": "https://github.com/OpenHands/software-agent-sdk/pull/4277",
-            "mergedAt": "2026-07-27T17:09:29Z"
-          },
-          "mostRecentMergedPr": {
-            "repo": "software-agent-sdk",
-            "number": 4444,
-            "title": "fix(acp): price cache and thought tokens, and stop stacking derived cost",
-            "url": "https://github.com/OpenHands/software-agent-sdk/pull/4444",
-            "mergedAt": "2026-12-17T16:30:19Z"
           }
         }
       }
