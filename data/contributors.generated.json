@@ -1,11 +1,180 @@
 {
-  "generatedAt": "2026-12-23T04:03:21.387Z",
+  "generatedAt": "2026-12-24T04:03:00.433Z",
   "organization": "OpenHands",
   "repoCount": 63,
   "scannedRepoCount": 63,
-  "totalMergedPrs": 3843,
+  "totalMergedPrs": 3856,
   "skippedRepos": [],
   "recentMergedPrs": [
+    {
+      "githubUserId": "360430079",
+      "login": "reedhopkins-openhands",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/360430079?v=4",
+      "profileUrl": "https://github.com/reedhopkins-openhands",
+      "pullRequest": {
+        "repo": "enterprise",
+        "number": 1761,
+        "title": "feat(llm-gateway): shared admin module and access rule; CLI now calls the module (OHE-4309)",
+        "url": "https://github.com/OpenHands/enterprise/pull/1761",
+        "mergedAt": "2026-12-23T20:48:23Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7746,
+        "title": "feat(agent-server): accept a sender-chosen message_id so a resend is saved once",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7746",
+        "mergedAt": "2026-12-23T16:38:38Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7618,
+        "title": "test(agent-server): count pending trajectory rows without racing the upload",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7618",
+        "mergedAt": "2026-12-23T14:35:20Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7744,
+        "title": "fix(acp): answer 400 when an ACP server refuses an unlisted model with -32603",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7744",
+        "mergedAt": "2026-12-23T13:57:15Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20755,
+        "title": "feat(chat): queue a message in the browser until the agent finishes",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20755",
+        "mergedAt": "2026-12-23T13:56:46Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7691,
+        "title": "feat(agent-server): add the client-only message_queue experimental switch",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7691",
+        "mergedAt": "2026-12-23T13:01:57Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20987,
+        "title": "fix(factories): keep table card edit controls inside the card and describe what Save stores",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20987",
+        "mergedAt": "2026-12-23T12:23:41Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20785,
+        "title": "fix(ingress): don't reuse upstream sockets for plain-HTTP backends (502 after a 500)",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20785",
+        "mergedAt": "2026-12-23T12:22:44Z"
+      }
+    },
+    {
+      "githubUserId": "177207606",
+      "login": "SaltGardenia",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/177207606?u=f95ffed971ba779783c692587004d4fe3532b9cd&v=4",
+      "profileUrl": "https://github.com/SaltGardenia",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20233,
+        "title": "fix(chat): enable Send for a programmatically restored composer draft",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20233",
+        "mergedAt": "2026-12-23T12:13:56Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "OpenHands",
+        "number": 20689,
+        "title": "docs(verify-openhands): map maintenance 2026-12-23",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20689",
+        "mergedAt": "2026-12-23T11:25:57Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7597,
+        "title": "Answer decision cards with the input request schema",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7597",
+        "mergedAt": "2026-12-23T11:14:22Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7742,
+        "title": "docs(verify): map maintenance 2026-12-23",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7742",
+        "mergedAt": "2026-12-23T09:42:31Z"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
+      "profileUrl": "https://github.com/enyst",
+      "pullRequest": {
+        "repo": "software-agent-sdk",
+        "number": 7723,
+        "title": "feat(ts-client): support embedding hosts (custom fetch, per-call cancel, typed 429, terminal status, event tail)",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7723",
+        "mergedAt": "2026-12-23T08:47:22Z"
+      }
+    },
     {
       "githubUserId": "6080905",
       "login": "enyst",
@@ -616,178 +785,52 @@
         "url": "https://github.com/OpenHands/OpenHands/pull/20006",
         "mergedAt": "2026-12-17T00:17:59Z"
       }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 19940,
-        "title": "fix(chat): open conversation mentions on the dashed conversation route",
-        "url": "https://github.com/OpenHands/OpenHands/pull/19940",
-        "mergedAt": "2026-12-16T22:37:06Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20095,
-        "title": "fix(tooltip): wrap tooltip text at spaces instead of inside words",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20095",
-        "mergedAt": "2026-12-16T22:36:01Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 6663,
-        "title": "fix(plugin): let conversation secrets win over the host env in a plugin's .mcp.json",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6663",
-        "mergedAt": "2026-12-16T22:34:53Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 6750,
-        "title": "fix(agent-server): send sync before error replies on the session socket",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6750",
-        "mergedAt": "2026-12-16T22:34:16Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7443,
-        "title": "fix(sdk): load a stored system prompt whose tool class is gone",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7443",
-        "mergedAt": "2026-12-16T22:33:18Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 19554,
-        "title": "fix(launch): keep a cleared launch-link number parameter numeric",
-        "url": "https://github.com/OpenHands/OpenHands/pull/19554",
-        "mergedAt": "2026-12-16T18:10:56Z"
-      }
-    },
+    }
+  ],
+  "contributors": [
     {
       "githubUserId": "360430079",
       "login": "reedhopkins-openhands",
       "avatarUrl": "https://avatars.githubusercontent.com/u/360430079?v=4",
       "profileUrl": "https://github.com/reedhopkins-openhands",
-      "pullRequest": {
+      "firstMergedPr": {
         "repo": "docs",
-        "number": 1294,
-        "title": "docs(enterprise): add a policy step for sandboxes without an egress group",
-        "url": "https://github.com/OpenHands/docs/pull/1294",
-        "mergedAt": "2026-12-16T16:14:50Z"
+        "number": 1232,
+        "title": "docs(enterprise): add Sandbox Specs guide, update related docs",
+        "url": "https://github.com/OpenHands/docs/pull/1232",
+        "mergedAt": "2026-12-05T02:47:08Z"
+      },
+      "mostRecentMergedPr": {
+        "repo": "enterprise",
+        "number": 1761,
+        "title": "feat(llm-gateway): shared admin module and access rule; CLI now calls the module (OHE-4309)",
+        "url": "https://github.com/OpenHands/enterprise/pull/1761",
+        "mergedAt": "2026-12-23T20:48:23Z"
+      },
+      "totalMergedPrs": 11,
+      "contributionYears": [
+        "2026"
+      ],
+      "yearly": {
+        "2026": {
+          "totalMergedPrs": 11,
+          "firstMergedPr": {
+            "repo": "docs",
+            "number": 1232,
+            "title": "docs(enterprise): add Sandbox Specs guide, update related docs",
+            "url": "https://github.com/OpenHands/docs/pull/1232",
+            "mergedAt": "2026-12-05T02:47:08Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "enterprise",
+            "number": 1761,
+            "title": "feat(llm-gateway): shared admin module and access rule; CLI now calls the module (OHE-4309)",
+            "url": "https://github.com/OpenHands/enterprise/pull/1761",
+            "mergedAt": "2026-12-23T20:48:23Z"
+          }
+        }
       }
     },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7611,
-        "title": "fix(ci): check the same Agent Server contract on PRs and main",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7611",
-        "mergedAt": "2026-12-16T13:19:51Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7487,
-        "title": "feat(verify-agent-server): jwt commands and a trajectory receiver fixture",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7487",
-        "mergedAt": "2026-12-16T09:06:49Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7595,
-        "title": "feat(projects): show what a project has cost (GET /api/projects/{id}/usage)",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7595",
-        "mergedAt": "2026-12-15T18:03:21Z"
-      }
-    },
-    {
-      "githubUserId": "55888002",
-      "login": "SamGulinello",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/55888002?u=c432ccf4c18c197bfa8de4ce49a5982ff8532e25&v=4",
-      "profileUrl": "https://github.com/SamGulinello",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 6523,
-        "title": "fix: serialize agent timestamps with timezone",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/6523",
-        "mergedAt": "2026-12-15T16:57:58Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "software-agent-sdk",
-        "number": 7593,
-        "title": "fix(sdk): keep the currency of each cost; ACP agents report theirs",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7593",
-        "mergedAt": "2026-12-15T16:42:07Z"
-      }
-    },
-    {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?u=c4daa7e0231a2998b9b17a062250d6dcfa86ab20&v=4",
-      "profileUrl": "https://github.com/enyst",
-      "pullRequest": {
-        "repo": "OpenHands",
-        "number": 20749,
-        "title": "fix(projects): show the page Back link only when the sidebar is hidden",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20749",
-        "mergedAt": "2026-12-15T16:25:38Z"
-      }
-    }
-  ],
-  "contributors": [
     {
       "githubUserId": "6080905",
       "login": "enyst",
@@ -802,12 +845,12 @@
       },
       "mostRecentMergedPr": {
         "repo": "software-agent-sdk",
-        "number": 7694,
-        "title": "fix(sdk): keep a tool batch's results together when a user message lands inside it",
-        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7694",
-        "mergedAt": "2026-12-23T00:28:37Z"
+        "number": 7746,
+        "title": "feat(agent-server): accept a sender-chosen message_id so a resend is saved once",
+        "url": "https://github.com/OpenHands/software-agent-sdk/pull/7746",
+        "mergedAt": "2026-12-23T16:38:38Z"
       },
-      "totalMergedPrs": 1484,
+      "totalMergedPrs": 1495,
       "contributionYears": [
         "2026",
         "2025",
@@ -849,7 +892,7 @@
           }
         },
         "2026": {
-          "totalMergedPrs": 1046,
+          "totalMergedPrs": 1057,
           "firstMergedPr": {
             "repo": "OpenHands",
             "number": 12234,
@@ -859,10 +902,53 @@
           },
           "mostRecentMergedPr": {
             "repo": "software-agent-sdk",
-            "number": 7694,
-            "title": "fix(sdk): keep a tool batch's results together when a user message lands inside it",
-            "url": "https://github.com/OpenHands/software-agent-sdk/pull/7694",
-            "mergedAt": "2026-12-23T00:28:37Z"
+            "number": 7746,
+            "title": "feat(agent-server): accept a sender-chosen message_id so a resend is saved once",
+            "url": "https://github.com/OpenHands/software-agent-sdk/pull/7746",
+            "mergedAt": "2026-12-23T16:38:38Z"
+          }
+        }
+      }
+    },
+    {
+      "githubUserId": "177207606",
+      "login": "SaltGardenia",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/177207606?u=f95ffed971ba779783c692587004d4fe3532b9cd&v=4",
+      "profileUrl": "https://github.com/SaltGardenia",
+      "firstMergedPr": {
+        "repo": "OpenHands",
+        "number": 19688,
+        "title": "fix(modals): let an open combobox listbox take Escape before the dialog closes",
+        "url": "https://github.com/OpenHands/OpenHands/pull/19688",
+        "mergedAt": "2026-11-16T11:13:45Z"
+      },
+      "mostRecentMergedPr": {
+        "repo": "OpenHands",
+        "number": 20233,
+        "title": "fix(chat): enable Send for a programmatically restored composer draft",
+        "url": "https://github.com/OpenHands/OpenHands/pull/20233",
+        "mergedAt": "2026-12-23T12:13:56Z"
+      },
+      "totalMergedPrs": 6,
+      "contributionYears": [
+        "2026"
+      ],
+      "yearly": {
+        "2026": {
+          "totalMergedPrs": 6,
+          "firstMergedPr": {
+            "repo": "OpenHands",
+            "number": 19688,
+            "title": "fix(modals): let an open combobox listbox take Escape before the dialog closes",
+            "url": "https://github.com/OpenHands/OpenHands/pull/19688",
+            "mergedAt": "2026-11-16T11:13:45Z"
+          },
+          "mostRecentMergedPr": {
+            "repo": "OpenHands",
+            "number": 20233,
+            "title": "fix(chat): enable Send for a programmatically restored composer draft",
+            "url": "https://github.com/OpenHands/OpenHands/pull/20233",
+            "mergedAt": "2026-12-23T12:13:56Z"
           }
         }
       }
@@ -906,92 +992,6 @@
             "title": "fix(acp): abort the turn immediately when close() lands mid-prompt",
             "url": "https://github.com/OpenHands/software-agent-sdk/pull/4334",
             "mergedAt": "2026-12-22T13:25:55Z"
-          }
-        }
-      }
-    },
-    {
-      "githubUserId": "360430079",
-      "login": "reedhopkins-openhands",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/360430079?v=4",
-      "profileUrl": "https://github.com/reedhopkins-openhands",
-      "firstMergedPr": {
-        "repo": "docs",
-        "number": 1232,
-        "title": "docs(enterprise): add Sandbox Specs guide, update related docs",
-        "url": "https://github.com/OpenHands/docs/pull/1232",
-        "mergedAt": "2026-12-05T02:47:08Z"
-      },
-      "mostRecentMergedPr": {
-        "repo": "OpenHands",
-        "number": 20911,
-        "title": "feat(factories): draw time series metric card reads",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20911",
-        "mergedAt": "2026-12-21T22:38:50Z"
-      },
-      "totalMergedPrs": 10,
-      "contributionYears": [
-        "2026"
-      ],
-      "yearly": {
-        "2026": {
-          "totalMergedPrs": 10,
-          "firstMergedPr": {
-            "repo": "docs",
-            "number": 1232,
-            "title": "docs(enterprise): add Sandbox Specs guide, update related docs",
-            "url": "https://github.com/OpenHands/docs/pull/1232",
-            "mergedAt": "2026-12-05T02:47:08Z"
-          },
-          "mostRecentMergedPr": {
-            "repo": "OpenHands",
-            "number": 20911,
-            "title": "feat(factories): draw time series metric card reads",
-            "url": "https://github.com/OpenHands/OpenHands/pull/20911",
-            "mergedAt": "2026-12-21T22:38:50Z"
-          }
-        }
-      }
-    },
-    {
-      "githubUserId": "177207606",
-      "login": "SaltGardenia",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/177207606?u=f95ffed971ba779783c692587004d4fe3532b9cd&v=4",
-      "profileUrl": "https://github.com/SaltGardenia",
-      "firstMergedPr": {
-        "repo": "OpenHands",
-        "number": 19688,
-        "title": "fix(modals): let an open combobox listbox take Escape before the dialog closes",
-        "url": "https://github.com/OpenHands/OpenHands/pull/19688",
-        "mergedAt": "2026-11-16T11:13:45Z"
-      },
-      "mostRecentMergedPr": {
-        "repo": "OpenHands",
-        "number": 20610,
-        "title": "fix(settings): manage provider connections from the Agent page",
-        "url": "https://github.com/OpenHands/OpenHands/pull/20610",
-        "mergedAt": "2026-12-21T14:35:08Z"
-      },
-      "totalMergedPrs": 5,
-      "contributionYears": [
-        "2026"
-      ],
-      "yearly": {
-        "2026": {
-          "totalMergedPrs": 5,
-          "firstMergedPr": {
-            "repo": "OpenHands",
-            "number": 19688,
-            "title": "fix(modals): let an open combobox listbox take Escape before the dialog closes",
-            "url": "https://github.com/OpenHands/OpenHands/pull/19688",
-            "mergedAt": "2026-11-16T11:13:45Z"
-          },
-          "mostRecentMergedPr": {
-            "repo": "OpenHands",
-            "number": 20610,
-            "title": "fix(settings): manage provider connections from the Agent page",
-            "url": "https://github.com/OpenHands/OpenHands/pull/20610",
-            "mergedAt": "2026-12-21T14:35:08Z"
           }
         }
       }
@@ -14154,9 +14154,9 @@
     },
     {
       "githubUserId": "59460476",
-      "login": "sub-fuzemobi",
+      "login": "timon0305",
       "avatarUrl": "https://avatars.githubusercontent.com/u/59460476?u=1554ff678b9876ca7f55aa05f8a3e6104d3af92e&v=4",
-      "profileUrl": "https://github.com/sub-fuzemobi",
+      "profileUrl": "https://github.com/timon0305",
       "firstMergedPr": {
         "repo": "OpenHands",
         "number": 12527,
@@ -18126,7 +18126,7 @@
     {
       "githubUserId": "30404367",
       "login": "loyx",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30404367?u=d6faeb634c4ffb06322f0d85100fa7cfb6737585&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30404367?u=e2734492059a09149c08f1676629eb3c6b636b17&v=4",
       "profileUrl": "https://github.com/loyx",
       "firstMergedPr": {
         "repo": "OpenHands",
@@ -29776,7 +29776,7 @@
     {
       "githubUserId": "73148791",
       "login": "theredbluepill",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/73148791?u=0fffa586b5bd2ffc2f6aded5c848be9e8cff8fa5&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/73148791?u=b0aa559f735765d10392c426fc324e8802249610&v=4",
       "profileUrl": "https://github.com/theredbluepill",
       "firstMergedPr": {
         "repo": "OpenHands",
