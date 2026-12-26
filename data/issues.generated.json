@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T04:32:36.304Z",
-  "windowStart": "2025-12-25T04:05:33.573Z",
-  "windowEnd": "2026-12-25T04:05:33.573Z",
+  "generatedAt": "2026-12-26T04:28:30.488Z",
+  "windowStart": "2025-12-26T04:04:46.792Z",
+  "windowEnd": "2026-12-26T04:04:46.792Z",
   "organization": "OpenHands",
   "repoCount": 63,
   "scannedRepoCount": 63,
-  "totalIssuesOpened": 2772,
-  "totalIssueComments": 4192,
+  "totalIssuesOpened": 2775,
+  "totalIssueComments": 4196,
   "skippedRepos": [],
   "repos": [
     {
@@ -132,7 +132,7 @@
       "repo": "docs",
       "isArchived": false,
       "isFork": false,
-      "issuesOpenedCount": 14,
+      "issuesOpenedCount": 13,
       "issueCommentsCount": 19
     },
     {
@@ -161,7 +161,7 @@
       "isArchived": false,
       "isFork": false,
       "issuesOpenedCount": 124,
-      "issueCommentsCount": 60
+      "issueCommentsCount": 61
     },
     {
       "repo": "freeze-on-ready-test",
@@ -244,8 +244,8 @@
       "repo": "OpenHands",
       "isArchived": false,
       "isFork": false,
-      "issuesOpenedCount": 1436,
-      "issueCommentsCount": 2204
+      "issuesOpenedCount": 1438,
+      "issueCommentsCount": 2207
     },
     {
       "repo": "openhands-aci",
@@ -391,7 +391,7 @@
       "repo": "software-agent-sdk",
       "isArchived": false,
       "isFork": false,
-      "issuesOpenedCount": 975,
+      "issuesOpenedCount": 977,
       "issueCommentsCount": 1448
     },
     {
@@ -452,6 +452,146 @@
     }
   ],
   "recentActivities": [
+    {
+      "type": "issueOpened",
+      "githubUserId": "112330973",
+      "login": "cuso4huang",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/112330973?v=4",
+      "profileUrl": "https://github.com/cuso4huang",
+      "createdAt": "2026-12-25T15:37:40Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7770,
+        "title": "[Bug]: LLMSummarizingCondenser CondensationRequest on short view computes negative events_from_tail, falling back to hard_context_reset and wiping keep_first prefix",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7770",
+        "createdAt": "2026-12-25T15:37:40Z"
+      }
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "112330973",
+      "login": "cuso4huang",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/112330973?v=4",
+      "profileUrl": "https://github.com/cuso4huang",
+      "createdAt": "2026-12-25T15:37:39Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7769,
+        "title": "[Bug]: LLMSummarizingCondenser.hard_context_reset() re-summarizes static CondensationSummaryEvent infinitely (follow-up to #7345 / PR #7376)",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7769",
+        "createdAt": "2026-12-25T15:37:39Z"
+      }
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "28388982",
+      "login": "jiakeboge",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28388982?v=4",
+      "profileUrl": "https://github.com/jiakeboge",
+      "createdAt": "2026-12-25T14:20:14Z",
+      "issue": {
+        "repo": "software-agent-sdk",
+        "number": 7004,
+        "title": "[Bug]: RemoteConversation.send_message(sender=...) silently drops the sender that LocalConversation records",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7004",
+        "createdAt": "2026-11-19T09:28:21Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7004#issuecomment-8068544728"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
+      "profileUrl": "https://github.com/enyst",
+      "createdAt": "2026-12-25T11:31:38Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 16839,
+        "title": "[Bug]: Proxy timeout listeners accumulate on keep-alive connections",
+        "url": "https://github.com/OpenHands/OpenHands/issues/16839",
+        "createdAt": "2026-08-23T18:09:01Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/16839#issuecomment-8064762450"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "205518349",
+      "login": "poetsandalmaker",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/205518349?v=4",
+      "profileUrl": "https://github.com/poetsandalmaker",
+      "createdAt": "2026-12-25T10:36:42Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 21081,
+        "title": "[Bug]: Sandbox goes MISSING (not PAUSED) on an active conversation, destroying the workspace well inside the retention window",
+        "url": "https://github.com/OpenHands/OpenHands/issues/21081",
+        "createdAt": "2026-12-25T08:57:53Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/21081#issuecomment-8063673121"
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "102196696",
+      "login": "daierenao",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/102196696?v=4",
+      "profileUrl": "https://github.com/daierenao",
+      "createdAt": "2026-12-25T10:08:53Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 20929,
+        "title": "[Feature]: Add Swedish (sv) locale",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20929",
+        "createdAt": "2026-12-19T13:51:10Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20929#issuecomment-8063112832"
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "205518349",
+      "login": "poetsandalmaker",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/205518349?v=4",
+      "profileUrl": "https://github.com/poetsandalmaker",
+      "createdAt": "2026-12-25T08:57:53Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 21081,
+        "title": "[Bug]: Sandbox goes MISSING (not PAUSED) on an active conversation, destroying the workspace well inside the retention window",
+        "url": "https://github.com/OpenHands/OpenHands/issues/21081",
+        "createdAt": "2026-12-25T08:57:53Z"
+      }
+    },
+    {
+      "type": "issueComment",
+      "githubUserId": "19785557",
+      "login": "rpraharaj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19785557?v=4",
+      "profileUrl": "https://github.com/rpraharaj",
+      "createdAt": "2026-12-25T08:21:33Z",
+      "issue": {
+        "repo": "extensions",
+        "number": 1105,
+        "title": "Game Studio: Game tab shows a previous local game in unrelated conversations",
+        "url": "https://github.com/OpenHands/extensions/issues/1105",
+        "createdAt": "2026-12-25T03:46:33Z"
+      },
+      "commentUrl": "https://github.com/OpenHands/extensions/issues/1105#issuecomment-8060867814"
+    },
+    {
+      "type": "issueOpened",
+      "githubUserId": "36699335",
+      "login": "ArinSrini",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36699335?v=4",
+      "profileUrl": "https://github.com/ArinSrini",
+      "createdAt": "2026-12-25T06:49:06Z",
+      "issue": {
+        "repo": "OpenHands",
+        "number": 21079,
+        "title": "[Bug]: main fails typecheck, lint and npm test: meta-profile-editor tests reference out-of-scope fixtures",
+        "url": "https://github.com/OpenHands/OpenHands/issues/21079",
+        "createdAt": "2026-12-25T06:49:06Z"
+      }
+    },
     {
       "type": "issueComment",
       "githubUserId": "83839267",
@@ -1252,163 +1392,197 @@
         "createdAt": "2026-09-09T20:08:47Z"
       },
       "commentUrl": "https://github.com/OpenHands/OpenHands/issues/17241#issuecomment-7976876573"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "142557582",
-      "login": "Linxiushen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/142557582?v=4",
-      "profileUrl": "https://github.com/Linxiushen",
-      "createdAt": "2026-12-23T01:08:27Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 7738,
-        "title": "[Bug]: A missing fallback profile can repeat the next provider and skip a restored preferred profile",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7738",
-        "createdAt": "2026-12-23T01:08:27Z"
-      }
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "365664421",
-      "login": "bcruz5810-collab",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/365664421?v=4",
-      "profileUrl": "https://github.com/bcruz5810-collab",
-      "createdAt": "2026-12-22T23:51:52Z",
-      "issue": {
-        "repo": "oss-agent-canvas",
-        "number": 209,
-        "title": "Image/file attachments always fail to send ('Failed to send') - message arrives text-only",
-        "url": "https://github.com/OpenHands/oss-agent-canvas/issues/209",
-        "createdAt": "2026-12-22T23:51:52Z"
-      }
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "337319790",
-      "login": "bloclabs-britney",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/337319790?v=4",
-      "profileUrl": "https://github.com/bloclabs-britney",
-      "createdAt": "2026-12-22T23:25:55Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 7734,
-        "title": "RouterLLM routes keep encrypted api_key after a conversation is re-hydrated (idle eviction or restart): LLMAuthenticationError on the next message",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7734",
-        "createdAt": "2026-12-22T23:25:55Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "55508179",
-      "login": "Kurokasaiken",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/55508179?v=4",
-      "profileUrl": "https://github.com/Kurokasaiken",
-      "createdAt": "2026-12-22T21:40:01Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 21010,
-        "title": "[Feature]: Record intent, idempotency key, and outcome proof for ACP tool calls in Agent Canvas",
-        "url": "https://github.com/OpenHands/OpenHands/issues/21010",
-        "createdAt": "2026-12-22T21:16:40Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/21010#issuecomment-7968705378"
-    },
-    {
-      "type": "issueOpened",
-      "githubUserId": "55508179",
-      "login": "Kurokasaiken",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/55508179?v=4",
-      "profileUrl": "https://github.com/Kurokasaiken",
-      "createdAt": "2026-12-22T21:16:40Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 21010,
-        "title": "[Feature]: Record intent, idempotency key, and outcome proof for ACP tool calls in Agent Canvas",
-        "url": "https://github.com/OpenHands/OpenHands/issues/21010",
-        "createdAt": "2026-12-22T21:16:40Z"
-      }
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "17520713",
-      "login": "ValerieQA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17520713?v=4",
-      "profileUrl": "https://github.com/ValerieQA",
-      "createdAt": "2026-12-22T20:34:14Z",
-      "issue": {
-        "repo": "software-agent-sdk",
-        "number": 5510,
-        "title": "Content-only assistant responses incorrectly terminate agent execution before the next tool call",
-        "url": "https://github.com/OpenHands/software-agent-sdk/issues/5510",
-        "createdAt": "2026-10-05T11:42:49Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/5510#issuecomment-7966707767"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "241066194",
-      "login": "Mirha-Saleem",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/241066194?v=4",
-      "profileUrl": "https://github.com/Mirha-Saleem",
-      "createdAt": "2026-12-22T19:45:50Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20925,
-        "title": "[Feature]: Show recorded tool-call approvals and rejections (ConfirmationDecisionEvent) in the conversation",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20925",
-        "createdAt": "2026-12-19T09:28:27Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20925#issuecomment-7965214968"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "241066194",
-      "login": "Mirha-Saleem",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/241066194?v=4",
-      "profileUrl": "https://github.com/Mirha-Saleem",
-      "createdAt": "2026-12-22T19:44:17Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 20948,
-        "title": "Misleading error classification: HTML/Cloudflare block page from upstream reported as LLMAuthenticationError",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20948",
-        "createdAt": "2026-12-20T02:11:45Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20948#issuecomment-7965167287"
-    },
-    {
-      "type": "issueComment",
-      "githubUserId": "54101044",
-      "login": "zhengqiuyang",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/54101044?v=4",
-      "profileUrl": "https://github.com/zhengqiuyang",
-      "createdAt": "2026-12-22T16:07:39Z",
-      "issue": {
-        "repo": "OpenHands",
-        "number": 19327,
-        "title": "Streamed reply freezes mid-list when a user message lands below the streaming slot",
-        "url": "https://github.com/OpenHands/OpenHands/issues/19327",
-        "createdAt": "2026-11-04T15:29:15Z"
-      },
-      "commentUrl": "https://github.com/OpenHands/OpenHands/issues/19327#issuecomment-7958080318"
     }
   ],
   "yearlyTotals": {
     "2025": {
-      "issuesOpened": 12,
-      "issueComments": 47,
+      "issuesOpened": 11,
+      "issueComments": 45,
       "uniqueIssueOpeners": 6,
       "uniqueCommenters": 16
     },
     "2026": {
-      "issuesOpened": 2760,
-      "issueComments": 4145,
-      "uniqueIssueOpeners": 907,
-      "uniqueCommenters": 1078
+      "issuesOpened": 2764,
+      "issueComments": 4151,
+      "uniqueIssueOpeners": 910,
+      "uniqueCommenters": 1081
     }
   },
   "users": [
+    {
+      "githubUserId": "112330973",
+      "login": "cuso4huang",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/112330973?v=4",
+      "profileUrl": "https://github.com/cuso4huang",
+      "issuesOpenedCount": 2,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-25T15:37:39Z",
+      "mostRecentActivityAt": "2026-12-25T15:37:40Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7769,
+        "title": "[Bug]: LLMSummarizingCondenser.hard_context_reset() re-summarizes static CondensationSummaryEvent infinitely (follow-up to #7345 / PR #7376)",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7769",
+        "createdAt": "2026-12-25T15:37:39Z"
+      },
+      "mostRecentIssue": {
+        "repo": "software-agent-sdk",
+        "number": 7770,
+        "title": "[Bug]: LLMSummarizingCondenser CondensationRequest on short view computes negative events_from_tail, falling back to hard_context_reset and wiping keep_first prefix",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7770",
+        "createdAt": "2026-12-25T15:37:40Z"
+      },
+      "mostRecentComment": null
+    },
+    {
+      "githubUserId": "28388982",
+      "login": "jiakeboge",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28388982?v=4",
+      "profileUrl": "https://github.com/jiakeboge",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 1,
+      "firstActivityAt": "2026-12-25T14:20:14Z",
+      "mostRecentActivityAt": "2026-12-25T14:20:14Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "software-agent-sdk",
+        "number": 7004,
+        "title": "[Bug]: RemoteConversation.send_message(sender=...) silently drops the sender that LocalConversation records",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/7004",
+        "createdAt": "2026-12-25T14:20:14Z",
+        "commentUrl": "https://github.com/OpenHands/software-agent-sdk/issues/7004#issuecomment-8068544728"
+      }
+    },
+    {
+      "githubUserId": "6080905",
+      "login": "enyst",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
+      "profileUrl": "https://github.com/enyst",
+      "issuesOpenedCount": 958,
+      "issueCommentsCount": 1153,
+      "firstActivityAt": "2025-12-26T19:16:48Z",
+      "mostRecentActivityAt": "2026-12-25T11:31:38Z",
+      "firstIssue": {
+        "repo": "software-agent-sdk",
+        "number": 1514,
+        "title": "Research: OAuth-based subscription tokens (ChatGPT/Codex, Claude) — findings and implementation outline",
+        "url": "https://github.com/OpenHands/software-agent-sdk/issues/1514",
+        "createdAt": "2025-12-26T19:39:05Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 21066,
+        "title": "[Bug]: Automation setup Save draft and Create store stale values while the agent's form update is still streaming in",
+        "url": "https://github.com/OpenHands/OpenHands/issues/21066",
+        "createdAt": "2026-12-24T09:59:32Z"
+      },
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 16839,
+        "title": "[Bug]: Proxy timeout listeners accumulate on keep-alive connections",
+        "url": "https://github.com/OpenHands/OpenHands/issues/16839",
+        "createdAt": "2026-12-25T11:31:38Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/16839#issuecomment-8064762450"
+      }
+    },
+    {
+      "githubUserId": "205518349",
+      "login": "poetsandalmaker",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/205518349?v=4",
+      "profileUrl": "https://github.com/poetsandalmaker",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 1,
+      "firstActivityAt": "2026-12-25T08:57:53Z",
+      "mostRecentActivityAt": "2026-12-25T10:36:42Z",
+      "firstIssue": {
+        "repo": "OpenHands",
+        "number": 21081,
+        "title": "[Bug]: Sandbox goes MISSING (not PAUSED) on an active conversation, destroying the workspace well inside the retention window",
+        "url": "https://github.com/OpenHands/OpenHands/issues/21081",
+        "createdAt": "2026-12-25T08:57:53Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 21081,
+        "title": "[Bug]: Sandbox goes MISSING (not PAUSED) on an active conversation, destroying the workspace well inside the retention window",
+        "url": "https://github.com/OpenHands/OpenHands/issues/21081",
+        "createdAt": "2026-12-25T08:57:53Z"
+      },
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 21081,
+        "title": "[Bug]: Sandbox goes MISSING (not PAUSED) on an active conversation, destroying the workspace well inside the retention window",
+        "url": "https://github.com/OpenHands/OpenHands/issues/21081",
+        "createdAt": "2026-12-25T10:36:42Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/21081#issuecomment-8063673121"
+      }
+    },
+    {
+      "githubUserId": "102196696",
+      "login": "daierenao",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/102196696?v=4",
+      "profileUrl": "https://github.com/daierenao",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 3,
+      "firstActivityAt": "2026-12-24T02:02:13Z",
+      "mostRecentActivityAt": "2026-12-25T10:08:53Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 20929,
+        "title": "[Feature]: Add Swedish (sv) locale",
+        "url": "https://github.com/OpenHands/OpenHands/issues/20929",
+        "createdAt": "2026-12-25T10:08:53Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20929#issuecomment-8063112832"
+      }
+    },
+    {
+      "githubUserId": "19785557",
+      "login": "rpraharaj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19785557?v=4",
+      "profileUrl": "https://github.com/rpraharaj",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 2,
+      "firstActivityAt": "2026-12-18T16:45:24Z",
+      "mostRecentActivityAt": "2026-12-25T08:21:33Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "extensions",
+        "number": 1105,
+        "title": "Game Studio: Game tab shows a previous local game in unrelated conversations",
+        "url": "https://github.com/OpenHands/extensions/issues/1105",
+        "createdAt": "2026-12-25T08:21:33Z",
+        "commentUrl": "https://github.com/OpenHands/extensions/issues/1105#issuecomment-8060867814"
+      }
+    },
+    {
+      "githubUserId": "36699335",
+      "login": "ArinSrini",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36699335?v=4",
+      "profileUrl": "https://github.com/ArinSrini",
+      "issuesOpenedCount": 1,
+      "issueCommentsCount": 0,
+      "firstActivityAt": "2026-12-25T06:49:06Z",
+      "mostRecentActivityAt": "2026-12-25T06:49:06Z",
+      "firstIssue": {
+        "repo": "OpenHands",
+        "number": 21079,
+        "title": "[Bug]: main fails typecheck, lint and npm test: meta-profile-editor tests reference out-of-scope fixtures",
+        "url": "https://github.com/OpenHands/OpenHands/issues/21079",
+        "createdAt": "2026-12-25T06:49:06Z"
+      },
+      "mostRecentIssue": {
+        "repo": "OpenHands",
+        "number": 21079,
+        "title": "[Bug]: main fails typecheck, lint and npm test: meta-profile-editor tests reference out-of-scope fixtures",
+        "url": "https://github.com/OpenHands/OpenHands/issues/21079",
+        "createdAt": "2026-12-25T06:49:06Z"
+      },
+      "mostRecentComment": null
+    },
     {
       "githubUserId": "83839267",
       "login": "DiegoDemontier",
@@ -1616,38 +1790,6 @@
       "mostRecentComment": null
     },
     {
-      "githubUserId": "6080905",
-      "login": "enyst",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6080905?v=4",
-      "profileUrl": "https://github.com/enyst",
-      "issuesOpenedCount": 959,
-      "issueCommentsCount": 1153,
-      "firstActivityAt": "2025-12-25T15:28:22Z",
-      "mostRecentActivityAt": "2026-12-24T12:26:37Z",
-      "firstIssue": {
-        "repo": "docs",
-        "number": 208,
-        "title": "Add docs for hooks example",
-        "url": "https://github.com/OpenHands/docs/issues/208",
-        "createdAt": "2025-12-25T15:28:22Z"
-      },
-      "mostRecentIssue": {
-        "repo": "OpenHands",
-        "number": 21066,
-        "title": "[Bug]: Automation setup Save draft and Create store stale values while the agent's form update is still streaming in",
-        "url": "https://github.com/OpenHands/OpenHands/issues/21066",
-        "createdAt": "2026-12-24T09:59:32Z"
-      },
-      "mostRecentComment": {
-        "repo": "OpenHands",
-        "number": 20963,
-        "title": "All tools blocked: sh: 0: cannot open /hooks/cos-guard.sh (hook registered, file absent in sandbox)",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20963",
-        "createdAt": "2026-12-24T12:26:37Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20963#issuecomment-8032849627"
-      }
-    },
-    {
       "githubUserId": "200757116",
       "login": "M-zaid-bilal",
       "avatarUrl": "https://avatars.githubusercontent.com/u/200757116?v=4",
@@ -1749,26 +1891,6 @@
         "url": "https://github.com/OpenHands/OpenHands/issues/20948",
         "createdAt": "2026-12-24T07:19:13Z",
         "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20948#issuecomment-8024765894"
-      }
-    },
-    {
-      "githubUserId": "102196696",
-      "login": "daierenao",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/102196696?v=4",
-      "profileUrl": "https://github.com/daierenao",
-      "issuesOpenedCount": 0,
-      "issueCommentsCount": 2,
-      "firstActivityAt": "2026-12-24T02:02:13Z",
-      "mostRecentActivityAt": "2026-12-24T02:02:47Z",
-      "firstIssue": null,
-      "mostRecentIssue": null,
-      "mostRecentComment": {
-        "repo": "OpenHands",
-        "number": 20970,
-        "title": "[Feature]: Design sheet for the factory content cards (description and worklog) in #20068",
-        "url": "https://github.com/OpenHands/OpenHands/issues/20970",
-        "createdAt": "2026-12-24T02:02:47Z",
-        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/20970#issuecomment-8016955679"
       }
     },
     {
@@ -3160,26 +3282,6 @@
         "createdAt": "2026-12-18T23:12:57Z"
       },
       "mostRecentComment": null
-    },
-    {
-      "githubUserId": "19785557",
-      "login": "rpraharaj",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/19785557?v=4",
-      "profileUrl": "https://github.com/rpraharaj",
-      "issuesOpenedCount": 0,
-      "issueCommentsCount": 1,
-      "firstActivityAt": "2026-12-18T16:45:24Z",
-      "mostRecentActivityAt": "2026-12-18T16:45:24Z",
-      "firstIssue": null,
-      "mostRecentIssue": null,
-      "mostRecentComment": {
-        "repo": "extensions",
-        "number": 667,
-        "title": "fix(triage): honor repo readiness gates and avoid ready-for-dev label loops",
-        "url": "https://github.com/OpenHands/extensions/issues/667",
-        "createdAt": "2026-12-18T16:45:24Z",
-        "commentUrl": "https://github.com/OpenHands/extensions/issues/667#issuecomment-7847031201"
-      }
     },
     {
       "githubUserId": "216480752",
@@ -13476,9 +13578,9 @@
     },
     {
       "githubUserId": "56440889",
-      "login": "okht",
+      "login": "bycht",
       "avatarUrl": "https://avatars.githubusercontent.com/u/56440889?v=4",
-      "profileUrl": "https://github.com/okht",
+      "profileUrl": "https://github.com/bycht",
       "issuesOpenedCount": 0,
       "issueCommentsCount": 1,
       "firstActivityAt": "2026-10-25T17:35:36Z",
@@ -22206,6 +22308,26 @@
         "url": "https://github.com/OpenHands/OpenHands/issues/17163",
         "createdAt": "2026-09-05T12:03:03Z",
         "commentUrl": "https://github.com/OpenHands/OpenHands/issues/17163#issuecomment-5551656448"
+      }
+    },
+    {
+      "githubUserId": "194927794",
+      "login": "tonydzi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/194927794?v=4",
+      "profileUrl": "https://github.com/tonydzi",
+      "issuesOpenedCount": 0,
+      "issueCommentsCount": 1,
+      "firstActivityAt": "2026-09-05T06:38:42Z",
+      "mostRecentActivityAt": "2026-09-05T06:38:42Z",
+      "firstIssue": null,
+      "mostRecentIssue": null,
+      "mostRecentComment": {
+        "repo": "OpenHands",
+        "number": 16308,
+        "title": "[Feature] Usage metrics dashboard for token, ACU, and cost tracking",
+        "url": "https://github.com/OpenHands/OpenHands/issues/16308",
+        "createdAt": "2026-09-05T06:38:42Z",
+        "commentUrl": "https://github.com/OpenHands/OpenHands/issues/16308#issuecomment-5550028010"
       }
     },
     {
@@ -40671,8 +40793,8 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/242010411?v=4",
       "profileUrl": "https://github.com/itshae43",
       "issuesOpenedCount": 0,
-      "issueCommentsCount": 3,
-      "firstActivityAt": "2025-12-25T07:08:21Z",
+      "issueCommentsCount": 2,
+      "firstActivityAt": "2025-12-27T10:10:26Z",
       "mostRecentActivityAt": "2025-12-27T10:10:50Z",
       "firstIssue": null,
       "mostRecentIssue": null,
